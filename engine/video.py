@@ -1,6 +1,5 @@
-"""SON MOLA video motoru (19 Kasım: Kayıp Vakalar motorundan uyarlandı; seçimli "Sen olsan?" dizileri).
-Sahne = yapay zekâ çizimi (hareketli: parallax + parçacık) + karanlık renk + film greni + sis + kelime kelime alt yazı
-+ isteğe bağlı TELEFON ekranı (grup mesajları / bildirim) + sonda A/B SEÇİM kartı.
+"""Zaman Durağı video motoru (suç dosyaları).
+Sahne = yapay zekâ çizimi (hareketli: parallax + parçacık) + karanlık renk + film greni + sis + kelime kelime alt yazı.
 Kullanım: python -m engine.video <bölüm.json> <resim_klasörü> <çıktı.mp4>"""
 import json
 import re
@@ -18,7 +17,7 @@ W, H, FPS = 1080, 1920, 30
 IMG_Y, IMG_H = 210, 1440
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(ROOT, "fonts", "Poppins-Bold.ttf")
-HANDLE = "@sonmola.dizi"
+HANDLE = "@zamanduragi.tr"
 RED = (226, 58, 52)
 WHITE = (240, 240, 244)
 LEAD, GAP, FADE, END = 0.4, 0.45, 0.6, 3.2
@@ -36,22 +35,14 @@ def tr_upper(s):
 # --------------------------------------------------------------------------
 # Sabit katmanlar
 # --------------------------------------------------------------------------
-def bolum_etiketi(ep):
-    """Üst başlık: "MAHALLE GRUBU · 2. GECE" gibi (dizi_adi + gece); yoksa başlık."""
-    if ep.get("dizi_adi"):
-        g = f" · {ep['gece']}. GECE" if ep.get("gece") else ""
-        return tr_upper(f"{ep['dizi_adi']}{g}")
-    return tr_upper(ep["title"])
-
-
 def header(ep):
     im = Image.new("RGB", (W, H), (6, 7, 10))
     d = ImageDraw.Draw(im)
     f1 = font(30)
-    t1 = "S O N   M O L A   ·   S E N   O L S A N ?"
+    t1 = "K A Y I P   V A K A L A R"
     d.text(((W - d.textlength(t1, font=f1)) / 2, 52), t1, font=f1, fill=RED)
     size = 54
-    t2 = bolum_etiketi(ep)
+    t2 = tr_upper(f"Dosya #{int(ep['id']):03d} · {ep['title']}")
     while d.textlength(t2, font=font(size)) > W - 80 and size > 34:
         size -= 2
     d.text(((W - d.textlength(t2, font=font(size))) / 2, 104), t2, font=font(size), fill=WHITE)
@@ -256,173 +247,20 @@ def zoom_region(region, t):
     return np.asarray(crop.resize((w, h), Image.BILINEAR), np.float32)
 
 
-def _sar(d, metin, f, maxw):
-    return _kanca_sar(d, metin, f, maxw)
-
-
 def end_card(ep, k):
-    """Seçim varsa A/B kartı ("SEN OLSAN NE YAPARDIN?"), yoksa dizi finali kartı."""
     im = Image.new("RGB", (W, H), (0, 0, 0))
     d = ImageDraw.Draw(im)
     a = max(0.0, min(1.0, k))
     c = lambda col: tuple(int(v * a) for v in col)  # noqa: E731
-    secim = ep.get("secim")
-    if secim:
-        f1 = font(70)
-        t1 = "SEN OLSAN NE YAPARDIN?"
-        while d.textlength(t1, font=f1) > W - 80:
-            f1 = font(f1.size - 4)
-        d.text(((W - d.textlength(t1, font=f1)) / 2, 420), t1, font=f1, fill=c(WHITE))
-        y = 600
-        for harf in ("A", "B"):
-            f2 = font(52)
-            lines = _sar(d, secim[harf], f2, W - 330)[:3]
-            bh = 70 * len(lines) + 70
-            renk = RED if harf == "A" else (70, 110, 200)
-            d.rounded_rectangle([90, y, W - 90, y + bh], 30, outline=c(renk), width=6, fill=c((14, 14, 18)))
-            fh = font(96)
-            d.text((130, y + bh / 2 - 62), harf, font=fh, fill=c(renk))
-            yy = y + 35
-            for ln in lines:
-                d.text((260, yy), ln, font=f2, fill=c(WHITE))
-                yy += 70
-            y += bh + 50
-        f3 = font(46)
-        t3 = "Yorumlara A ya da B yaz"
-        d.text(((W - d.textlength(t3, font=f3)) / 2, y + 30), t3, font=f3, fill=c(WHITE))
-        f4 = font(38)
-        t4 = "En çok seçilen yol yarın gerçek olacak"
-        d.text(((W - d.textlength(t4, font=f4)) / 2, y + 100), t4, font=f4, fill=c((170, 172, 185)))
-    else:
-        t1 = ep.get("son_kart", "SON MOLA")
-        f1 = font(84)
-        d.text(((W - d.textlength(t1, font=f1)) / 2, 760), t1, font=f1, fill=c(RED))
-        f2 = font(46)
-        t2 = ep.get("son_alt", "Yeni hikâye yarın akşam")
-        d.text(((W - d.textlength(t2, font=f2)) / 2, 890), t2, font=f2, fill=c(WHITE))
+    t1 = ep.get("son_kart", "FAİL MEÇHUL")
+    f1 = font(84)
+    d.text(((W - d.textlength(t1, font=f1)) / 2, 760), t1, font=f1, fill=c(RED))
+    f2 = font(46)
+    t2 = ep.get("son_alt", "Her gün yeni bir suç dosyası")
+    d.text(((W - d.textlength(t2, font=f2)) / 2, 890), t2, font=f2, fill=c(WHITE))
     f3 = font(42)
-    d.text(((W - d.textlength(HANDLE, font=f3)) / 2, 1560), HANDLE, font=f3, fill=c((150, 152, 165)))
+    d.text(((W - d.textlength(HANDLE, font=f3)) / 2, 1000), HANDLE, font=f3, fill=c((150, 152, 165)))
     return np.asarray(im, np.float32)
-
-
-# --------------------------------------------------------------------------
-# Telefon ekranı (19 Kasım): sahnede "telefon" alanı varsa çizimin üstüne telefon gelir.
-#   "telefon": {"baslik": "Apartman Sakinleri", "alt": "24 kişi",
-#               "mesajlar": [{"kim": "Kapıcı", "metin": "Kimse kapısını açmasın."}, {"ben": true, "metin": "Ne oldu?"}],
-#               "bildirim": "Bilinmeyen numara: Arkana bakma."}   (bildirim tek başına da olabilir)
-# Mesajlar sahne süresine yayılarak tek tek belirir. Telefon sahne başında aşağıdan kayarak gelir.
-# --------------------------------------------------------------------------
-PH_W, PH_H = 700, 940
-
-
-def _metin_sar(d, metin, f, maxw):
-    satir, cur = [], ""
-    for w in metin.split():
-        t = (cur + " " + w).strip()
-        if d.textlength(t, font=f) > maxw and cur:
-            satir.append(cur)
-            cur = w
-        else:
-            cur = t
-    if cur:
-        satir.append(cur)
-    return satir
-
-
-class Telefon:
-    def __init__(self, spec):
-        self.spec = spec
-        self.msgs = spec.get("mesajlar", [])
-        self.cache = {}
-
-    def layer(self, n, bildirim_a):
-        key = (n, round(bildirim_a, 1))
-        if key in self.cache:
-            return self.cache[key]
-        im = Image.new("RGBA", (PH_W + 40, PH_H + 40), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
-        d.rounded_rectangle([20, 20, PH_W + 20, PH_H + 20], 70, fill=(8, 8, 10, 255), outline=(60, 62, 70, 255), width=6)
-        x0, y0, x1, y1 = 44, 44, PH_W - 4, PH_H - 4
-        d.rounded_rectangle([x0, y0, x1, y1], 52, fill=(17, 27, 33, 255))
-        d.rounded_rectangle([x0, y0, x1, y0 + 120], 52, fill=(31, 44, 52, 255))
-        d.rectangle([x0, y0 + 70, x1, y0 + 120], fill=(31, 44, 52, 255))
-        d.text((x0 + 40, y0 + 20), "03:12", font=font(26), fill=(220, 220, 225, 255))
-        if self.spec.get("baslik"):
-            d.ellipse([x0 + 30, y0 + 58, x0 + 82, y0 + 110], fill=(90, 96, 110, 255))
-            d.text((x0 + 100, y0 + 54), self.spec["baslik"][:26], font=font(32), fill=(240, 240, 244, 255))
-            if self.spec.get("alt"):
-                d.text((x0 + 100, y0 + 90), self.spec["alt"][:40], font=font(20), fill=(150, 160, 170, 255))
-        y = y0 + 150
-        fm, fk = font(30), font(22)
-        bloklar = []
-        for m in self.msgs[:n]:
-            ben = m.get("ben")
-            lines = _metin_sar(d, m["metin"], fm, PH_W - 230)
-            h = 40 * len(lines) + (70 if not ben and m.get("kim") else 40)
-            bloklar.append((m, lines, h))
-        toplam = sum(h + 18 for _, _, h in bloklar)
-        alan = (y1 - 40) - y
-        if toplam > alan:          # eski mesajlar yukarı kayar
-            y -= toplam - alan
-        for m, lines, h in bloklar:
-            ben = m.get("ben")
-            bw = max(d.textlength(ln, font=fm) for ln in lines) + 50
-            if not ben and m.get("kim"):
-                bw = max(bw, d.textlength(m["kim"], font=fk) + 50)
-            bx = x1 - 30 - bw if ben else x0 + 30
-            if y + h > y0 + 130:
-                d.rounded_rectangle([bx, y, bx + bw, y + h], 22,
-                                    fill=(0, 92, 75, 255) if ben else (32, 44, 51, 255))
-                yy = y + 14
-                if not ben and m.get("kim"):
-                    d.text((bx + 24, yy), m["kim"], font=fk, fill=m.get("renk_rgba", (233, 113, 90, 255)))
-                    yy += 32
-                for ln in lines:
-                    d.text((bx + 24, yy), ln, font=fm, fill=(236, 238, 240, 255))
-                    yy += 40
-            y += h + 18
-        d.rectangle([0, 0, PH_W + 40, 20], fill=(0, 0, 0, 0))
-        if self.spec.get("bildirim") and bildirim_a > 0:
-            a = int(255 * bildirim_a)
-            fb = font(30)
-            lines = _metin_sar(d, self.spec["bildirim"], fb, PH_W - 120)[:3]
-            bh = 44 * len(lines) + 40
-            d.rounded_rectangle([x0 + 16, y0 + 130, x1 - 16, y0 + 130 + bh], 26, fill=(235, 235, 240, a))
-            yy = y0 + 150
-            for ln in lines:
-                d.text((x0 + 44, yy), ln, font=fb, fill=(20, 20, 24, a))
-                yy += 44
-        arr = np.asarray(im, np.float32)
-        self.cache[key] = arr
-        return arr
-
-    def ciz(self, frame, t0, dur, t):
-        """Sahne başlangıcı t0, süresi dur; t anındaki telefonu kareye bindirir."""
-        e = t - t0
-        if e < 0:
-            return
-        gir = min(1.0, e / 0.45)
-        gir = 1 - (1 - gir) ** 3
-        n = len(self.msgs)
-        if n:
-            adim = max(0.6, (dur - 0.6) / n)
-            goster = min(n, 1 + int(max(0.0, e - 0.35) / adim))
-        else:
-            goster = 0
-        b_a = 0.0
-        if self.spec.get("bildirim"):
-            bt = 0.5 if not n else max(0.5, dur * 0.6)
-            b_a = max(0.0, min(1.0, (e - bt) / 0.3))
-        lay = self.layer(goster, b_a)
-        h, w = lay.shape[:2]
-        x = (W - w) // 2
-        y = int(IMG_Y + 150 + (1 - gir) * 900)
-        y2 = min(H, y + h)
-        if y2 <= y:
-            return
-        sub = lay[: y2 - y]
-        al = sub[..., 3:4] / 255
-        frame[y:y2, x:x + w] = frame[y:y2, x:x + w] * (1 - al) + sub[..., :3] * al
 
 
 # --------------------------------------------------------------------------
@@ -446,7 +284,7 @@ def render_episode(ep_path, img_dir, out):
     starts, speech_end = plan([d for _, d in parts])
     total = speech_end + END
     audio = os.path.join(work, "audio.wav")
-    S.birlestir(parts, starts, total, audio, work, sting_at=max(1.0, speech_end - 1.4), seed=int(ep.get("seed", 7)) % 100000 + 7)
+    S.birlestir(parts, starts, total, audio, work, sting_at=max(1.0, speech_end - 1.4), seed=int(ep["id"]) + 7)
     print(f"Süre: {total:.1f} sn", flush=True)
 
     hdr = header(ep)
@@ -463,8 +301,7 @@ def render_episode(ep_path, img_dir, out):
         sis = s.get("sis", 0.35 if any(k in p for k in ("fog", "mist", "haze")) else 0.12)
         prepared.append({"t": 0.0 if i == 0 else st - 0.3, "mot": mot, "sis": sis, "sicak": s.get("sicak", False),
                          "caps": chunks(word_times(s["text"], st, d)),
-                         "tag": tag_layer(s["yer"]) if s.get("yer") else None,
-                         "tel": Telefon(s["telefon"]) if s.get("telefon") else None, "st": st, "dur": d})
+                         "tag": tag_layer(s["yer"]) if s.get("yer") else None})
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", audio, "-c:v", "libx264", "-preset", "veryfast",
                            "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest",
@@ -504,8 +341,6 @@ def render_episode(ep_path, img_dir, out):
             sub = frame[IMG_Y + 40:IMG_Y + 40 + th, 40:40 + tw]
             al = cur["tag"][..., 3:4] / 255 * ta
             frame[IMG_Y + 40:IMG_Y + 40 + th, 40:40 + tw] = sub * (1 - al) + cur["tag"][..., :3] * al
-        if cur.get("tel") is not None:
-            cur["tel"].ciz(frame, cur["t"] + 0.1, cur["dur"] + (cur["st"] - cur["t"]), t)
         for ch in ([] if (klay is not None and t < kbit - 0.3) else cur["caps"]):
             if ch[0][1] - 0.05 <= t <= ch[-1][2] + 0.2:
                 hi = max([i for i, (_, s0, _) in enumerate(ch) if s0 <= t] or [0])

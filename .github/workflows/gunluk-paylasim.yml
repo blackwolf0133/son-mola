@@ -1,4 +1,4 @@
-# SON MOLA: hazır olan sıradaki bölümü paylaşır (her akşam ~21:30). Seçimli gecede yorumlardaki A/B oylarına göre dal seçer.
+# Hazır olan sıradaki dosyayı Instagram'a Reel olarak paylaşır (her akşam ~17:45; yedek: Claude alarmı 17:40).
 name: Günlük paylaşım
 
 on:
@@ -49,7 +49,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           FORCE: ${{ inputs.zorla && '1' || '' }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
           export READY="$(gh release list --repo "${{ github.repository }}" --limit 100 --json tagName --jq '.[].tagName' | grep '^hazir-' | sed 's/^hazir-//' | tr '\n' ' ')"
           echo "Hazır olanlar: $READY"
@@ -83,7 +82,7 @@ jobs:
       - name: Kaydı yaz
         if: steps.sec.outputs.id != ''
         run: |
-          git config user.name "son-mola-bot"
+          git config user.name "zamanduragi-bot"
           git config user.email "bot@users.noreply.github.com"
           git add state/posted.json
           git commit -m "Paylaşıldı: bölüm ${{ steps.sec.outputs.id }}" || echo "değişiklik yok"
@@ -95,5 +94,4 @@ jobs:
         run: |
           ID="${{ steps.sec.outputs.id }}"
           gh release delete "hazir-${ID}" --cleanup-tag -y --repo "${{ github.repository }}" || true
-          for X in ${{ steps.sec.outputs.atlanan }}; do gh release delete "hazir-${X}" --cleanup-tag -y --repo "${{ github.repository }}" || true; gh release delete "cizim-${X}" --cleanup-tag -y --repo "${{ github.repository }}" || true; done
           gh workflow run hazirla.yml --repo "${{ github.repository }}"

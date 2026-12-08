@@ -44,11 +44,6 @@ jobs:
           export READY="$(gh release list --repo "${{ github.repository }}" --limit 100 --json tagName --jq '.[].tagName' | grep '^hazir-' | sed 's/^hazir-//' | tr '\n' ' ')"
           echo "Hazır olanlar: $READY"
           python daily.py pick-prepare
-      - name: Zaman Durağı 3D render'ını başlat
-        if: steps.sec.outputs.zaman_id != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run zaman-render.yml -f bolum="${{ steps.sec.outputs.zaman_id }}" --repo "${{ github.repository }}"
       - name: Çizim sürümünü aç
         if: steps.sec.outputs.id != '' && inputs.sahneler == ''
         env:
@@ -66,7 +61,7 @@ jobs:
       fail-fast: false
       max-parallel: 4   # paylaşım işlerine yer kalsın (hesapta aynı anda en fazla 20 iş)
       matrix:
-        sahne: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        sahne: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - name: Bu sahne çizilecek mi?
         id: sel

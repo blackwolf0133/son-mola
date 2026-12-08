@@ -1,0 +1,81 @@
+{
+ "id": "202",
+ "slug": "alcatraz_kacis",
+ "title": "Kaçılamaz Adadan Kaçış",
+ "seed": 2202,
+ "kanca_yazi": "Kaçılamaz denen adadan üç adam kaçtı",
+ "scenes": [
+  {
+   "text": "Kaçılamaz denen hapishaneden üç adam kaçtı. Geriye sadece alçıdan kafalar kaldı. Peki adamlar nereye gitti?",
+   "prompt": "Dark prison cell bed with a pale plaster head resting on the pillow under a blanket seen from the corridor, one flickering bulb, cold teal shadows",
+   "yer": "Alcatraz, ABD · 1962",
+   "sis": 0.2
+  },
+  {
+   "text": "San Francisco Körfezi'ndeki Alcatraz, soğuk sularla çevriliydi. 1962'de Frank Morris ile Anglin kardeşler, yan yana hücrelere konuldu. Ve üçü de aynı şeyi düşünüyordu.",
+   "prompt": "Alcatraz island prison on a foggy bay at night, searchlight beam sweeping across black water, wide dramatic shot",
+   "yer": "San Francisco Körfezi · 1962",
+   "sis": 0.35
+  },
+  {
+   "text": "Planı Morris yönetiyordu. Üç ay boyunca, yemekhaneden aldıkları kaşıkları bileyip hücre duvarlarındaki havalandırma deliklerini genişlettiler. Ama yokluklarını nasıl saklayacaklardı?",
+   "prompt": "Close up of a bent metal spoon scratching a crumbling concrete vent hole in a prison cell wall, a single tiny warm light, dust",
+   "yer": "Alcatraz · hücre bloğu",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Cevap korkunç derecede yaratıcıydı. Alçıdan, deri renginde boyayla ve gerçek saçtan, kendi kafalarının kopyalarını yaptılar.",
+   "prompt": "Three pale plaster heads with real hair lined on a prison cell shelf in dim amber light, no faces visible only the backs of the heads",
+   "yer": "Alcatraz",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "11 Haziran 1962 gecesi, yataklara kafaları yatırdılar, deliklerden süzüldüler ve borulardan çatıya tırmandılar.",
+   "prompt": "A dark narrow utility corridor behind prison cells with pipes on the wall and a tiny escape hole, silhouette of a man climbing, cold light",
+   "yer": "Alcatraz · çatıya yolculuk",
+   "sis": 0.3
+  },
+  {
+   "text": "Sabah sayımında gardiyanlar yatakları kontrol etti. Yatakta kafalar duruyordu. Adamlar yoktu. Hapishane alarma geçti.",
+   "prompt": "A prison guard silhouette with a flashlight at a cell door at dawn, three beds with blanket shapes, tense grey light",
+   "yer": "12 Haziran 1962",
+   "sis": 0.2
+  },
+  {
+   "text": "Körfezde araştırma başladı. Adada ve Angel Island'da el yapımı küreklere rastlandı. Ama ne bir ceset çıktı, ne de bir iz.",
+   "prompt": "A homemade wooden paddle resting on a rocky shore of a foggy island at dawn, cold waves, no people",
+   "yer": "Angel Island · 1962",
+   "sis": 0.4
+  },
+  {
+   "text": "Su, o gece yaklaşık on iki derece soğuktu. FBI, on yedi yıl sürdürdüğü soruşturmayı 1979'da kapattı. Adamların kaçıp kaçmadığı belirlenemedi.",
+   "prompt": "A dark choppy bay water at night with a faint distant city light across the water and a tiny shape of a raft barely visible, wide shot",
+   "yer": "San Francisco Körfezi",
+   "sis": 0.35
+  },
+  {
+   "text": "2013'te FBI'a bir mektup geldi. John Anglin'den olduğu iddia ediliyordu. Mektupta, üçünün de karaya çıktığı yazıyordu. Gerçek mi, bilinmiyor.",
+   "prompt": "A sealed old envelope and a folded letter on a dark wooden desk under a single lamp, cold teal shadows, no readable text",
+   "yer": "FBI · 2013",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Bu kadar planı yapan üç adam, o soğuk suyu geçti mi? Bunu, imkânsız diye bir şey olmadığını savunan arkadaşına gönder.",
+   "prompt": "A lone wooden raft shape drifting in dark misty water under a vast cold sky toward a faint shoreline, no people visible",
+   "sis": 0.4
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "Kaçılamaz denen Alcatraz'dan üç adam kaçtı. Geriye sadece alçı kafalar kaldı. Karaya çıktılar mı, boğuldular mı? 🕵️\n\nAnlatım kaynaklara dayanır; üçünün akıbeti kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#alcatraz",
+  "#sucdosyası",
+  "#fbi",
+  "#büyükkaçış",
+  "#zamanduragi"
+ ]
+}

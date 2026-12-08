@@ -1,0 +1,80 @@
+{
+ "id": "201",
+ "slug": "dan_cooper",
+ "title": "Uçaktan Atlayan Adam",
+ "seed": 2201,
+ "kanca_yazi": "Uçaktan atlayan adam nereye gitti?",
+ "scenes": [
+  {
+   "text": "Bir adam 200 bin dolarla uçaktan atladı. Kırk dört yıl aradılar. Neden bulunamadı?",
+   "prompt": "A dark open rear airstair of a Boeing 727 at night with cold wind and clouds behind it, nobody visible, one briefcase on a seat",
+   "yer": "Washington, ABD · 1971",
+   "sis": 0.2
+  },
+  {
+   "text": "24 Kasım 1971. Şükran Günü arifesi. Portland havalimanında bir adam, nakit parayla Seattle'a tek yön bilet aldı. Adı: Dan Cooper. Ama bu ad bile gerçek miydi?",
+   "prompt": "A man in a dark suit and sunglasses seen from behind at a 1970s airline ticket counter holding a black attaché case, warm amber lamp, shadows",
+   "yer": "Portland, ABD · 24 Kasım 1971",
+   "sicak": true
+  },
+  {
+   "text": "Uçak havalanınca burbonlu soda söyledi. Sonra genç bir hostese bir not uzattı. Notta tek bir şey yazıyordu: bomba.",
+   "prompt": "Interior of a 1970s airliner cabin at night, a lone man in a dark suit sitting in the last row seen from behind, a small glass on the tray table, dim amber light",
+   "yer": "Northwest Orient 305",
+   "sis": 0.15,
+   "say": "Uçak havalanınca burbonlu soda söyledi. Sonra genç bir hostese bir not uzattı. Notta tek bir şey yazıyordu: bomba."
+  },
+  {
+   "text": "İstekleri açıktı: 200 bin dolar nakit ve paraşütler. Havayolunun başkanı, hiç tereddüt etmeden ödemeyi kabul etti. Ama adam bu parayla nereye gidecekti?",
+   "prompt": "A parked 1970s Boeing 727 on a wet runway at night surrounded by dark emergency vehicles and headlights through mist, no people close",
+   "yer": "Seattle, ABD · aynı gece",
+   "sis": 0.3
+  },
+  {
+   "text": "Seattle'da yolcular indirildi. Para ve paraşütler getirildi. Uçak yeniden havalandı. Adam, Meksika'ya gitmelerini istiyordu. Ama asıl plan başkaydı.",
+   "prompt": "A Boeing 727 taking off from a dark runway into stormy night sky, red wing light blinking, rain streaks, wide shot",
+   "yer": "Seattle · gece",
+   "sis": 0.3
+  },
+  {
+   "text": "Karanlık bir gecede, uçağın arka merdiveni açıldı. Adam, 200 bin dolarıyla boşluğa atladı. Kimse atladığı anı görmedi.",
+   "prompt": "A dark open airstair door at the tail of an airplane at night, wind blowing curtains, a lone briefcase tipped on the floor, abstract deep black outside",
+   "yer": "Washington · gece",
+   "sis": 0.3
+  },
+  {
+   "text": "FBI yüzlerce kişiyi sorguladı, sayısız ipucunu taradı. Ormanı, nehirleri aradılar. Ne bir ceset çıktı, ne bir paraşüt.",
+   "prompt": "Silhouettes of investigators with flashlights walking through a dark pine forest in fog at dawn, evidence markers glowing faintly",
+   "yer": "Güneybatı Washington",
+   "sis": 0.4
+  },
+  {
+   "text": "Sonra, 1980'de, sekiz yaşında bir çocuk nehir kıyısında çürümüş yirmilik dolar tomarları buldu. Seri numaraları fidye parasıyla eşleşti.",
+   "prompt": "Rotted bundles of old banknotes half buried in sand on a river bank at dusk, close up, cold light, no people",
+   "yer": "Columbia Nehri · 1980",
+   "sis": 0.2
+  },
+  {
+   "text": "Aradan kırk dört yıl geçti. 2016'da FBI aktif soruşturmayı askıya aldı. Adamın kim olduğu hâlâ bilinmiyor.",
+   "prompt": "A cork evidence board with maps strings and old photos facing away from camera in a dark office, a single desk lamp, dust in the light",
+   "yer": "FBI · 2016",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "O gece o karanlıkta gerçekte ne oldu? Bunu, her şeyin bir cevabı olduğuna inanan arkadaşına gönder.",
+   "prompt": "An empty dark parachute harness hanging from a tree branch in a foggy forest at night, moonlight, no people",
+   "sis": 0.3
+  }
+ ],
+ "son_kart": "FAİL MEÇHUL",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1971'de bir adam uçağı kaçırdı, 200 bin dolarla karanlığa atladı ve bir daha görülmedi. FBI 44 yıl aradı. 🕵️\n\nBu videodaki anlatım kaynaklara dayanır; adamın kim olduğu kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#dbcooper",
+  "#sucdosyası",
+  "#fbi",
+  "#çözülememişvakalar",
+  "#zamanduragi"
+ ]
+}

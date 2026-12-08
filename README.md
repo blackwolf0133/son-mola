@@ -1,9 +1,10 @@
-# SON MOLA · @sonmola.dizi
+# Zaman Durağı · @zamanduragi.tr
 
-Çöp adamlarla günlük gizem/gerilim dizisi. Her gün 17:45'te bir bölüm Reels olarak paylaşılır.
+Dünyaca bilinen gerçek suç dosyaları ve dedektif soruşturmaları: karanlık film noir çizimler, gerilimli Gemini anlatıcı, "ya sonra?" dedirten kurgu.
+Her gün yeni bir Reel (saat: `kanal/slotlar.txt`).
 
-- Hikâye ve kurallar: `docs/dizi_kitabi.md` · Teknik format: `docs/senaryo_formati.md`
-- Bölümler: `episodes/` · Paylaşım kaydı: `state/posted.json`
-- İş akışları: Günlük paylaşım (21:03 TR'de başlar), Ses dene (paylaşım yok), Bağlantı testi, İstatistik
-- Gerekli secret'lar: `IG_ACCESS_TOKEN`, `GEMINI_API_KEY`. Paylaşım sadece `@sonmola.dizi` hesabına yapılır (kod hesap adını doğrular).
-- Anlatıcı sesi: `assets/voice/gemini_ses` dosyasındaki Gemini sesi.
+- Format ve kurallar: `docs/senaryo_formati.md` · Dosyalar: `episodes/` (201'den) · Paylaşım kaydı: `state/posted.json`
+- **Hazırla**: sıradaki dosyanın sahnelerini paralel çizer (Gemini ile hata kontrolü), sesi + müziği ekler, `hazir-<id>` sürümüne koyar.
+- **Günlük paylaşım**: hazır olan sıradaki dosyayı paylaşır (yalnızca `assets/yayinda` varken). **Nabız**: vakit bekçisi. **Önizleme**: farklı seslerle deneme.
+- Secret'lar: `IG_ACCESS_TOKEN`, `GEMINI_API_KEY`. Paylaşım yalnızca `@zamanduragi.tr` hesabına yapılır (kod hesap adını doğrular).
+- Eski 3D "Zaman Durağı" (Z01-Z06) ve Son Mola dizisi `arsiv_zaman/` ve `arsiv_cairo/` altında.

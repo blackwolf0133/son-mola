@@ -1,4 +1,4 @@
-"""Kayıp Vakalar sahne çizimi: FLUX.2-klein-4B (Apache-2.0), stable-diffusion.cpp ile CPU'da.
+"""Zaman Durağı sahne çizimi: FLUX.2-klein-4B (Apache-2.0), stable-diffusion.cpp ile CPU'da.
 Kullanım: python -m engine.scenes <bölüm.json> <sahne_no> <sd-cli yolu> <çıktı_klasörü>"""
 import os, re, sys, time, subprocess
 from huggingface_hub import list_repo_files, hf_hub_download
@@ -9,9 +9,9 @@ MODEL = {
     "vae": [("Comfy-Org/flux2-klein-4B", r"vae/.*\.safetensors$")],
     "steps": 4,
 }
-STYLE = ("Dark atmospheric cinematic digital painting, muted desaturated colors, cold blue and grey tones, "
-         "moody dramatic lighting, film grain, eerie and mysterious mood, realistic proportions, "
-         "no gore, no blood, no text, no letters.")
+STYLE = ("Film noir true-crime documentary illustration, dark atmospheric cinematic digital painting, low-key high-contrast lighting, "
+         "desaturated with deep teal shadows and a single warm amber light source, heavy film grain, tense suspenseful mood, "
+         "realistic proportions, faces turned away or in shadow, no gore, no blood, no text, no letters.")
 WIDTH, HEIGHT = 768, 1024
 
 

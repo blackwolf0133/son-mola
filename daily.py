@@ -1,9 +1,16 @@
-"""SON MOLA (@sonmola.dizi) - günlük otomasyon, seçimli "Sen olsan?" dizileri (19 Kasım).
+"""Zaman Durağı (@zamanduragi.tr) - günlük suç dosyası otomasyonu (8 Aralık 2026 yeni format).
 
-Bölüm kimlikleri: dizi numarası + gece (+ dal). Örn. 1. dizi: 101 (1. gece), 102A / 102B (2. gece, iki dal),
-103A / 103B, 104A / 104B. Seçimli gecede (dal'lı bölüm) robot bir önceki paylaşılan bölümün yorumlarındaki
-A/B oylarını sayar, çoğunluğun dalını paylaşır, öbür dalı "atlanan" listesine yazar. Beraberlik/oy yoksa
-bölümdeki "varsayilan" (yoksa A). Dallar bir sonraki gecede aynı noktada birleşir (A ve B'nin sonu aynı seçimle biter)."""
+Akış: 'Hazırla' iş akışı sıradaki bölümü önceden üretir (hazir-<id> sürümüne koyar),
+'Günlük paylaşım' iş akışı hazır olan ilk bölümü Instagram'a yükler.
+
+Komutlar:
+  python daily.py status
+  python daily.py pick-prepare  (READY="hazır id'ler")   -> hazırlanacak bölüm
+  python daily.py pick-publish  (READY="hazır id'ler")   -> paylaşılacak bölüm
+  python daily.py caption <id>                           -> paylaşım metni
+  python daily.py publish <id> --video-url U             -> paylaşır ve kaydeder
+  python daily.py check | refresh-token
+"""
 import argparse
 import datetime as dt
 import saat_kapisi
@@ -15,12 +22,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(ROOT, "state", "posted.json")
-AI_NOTE = "Kurgudur. Görseller ve ses yapay zekâ ile üretildi."
-# 23 Kasım: kanal "ZAMAN DURAĞI" formatına geçti (3D minyatür, yıllar içinde bir mekân).
-# kanal/format.txt = "zaman" iken bölümler zaman/bolumler/Z*.json'dan gelir.
-_FMT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kanal", "format.txt")
-ZAMAN = os.path.exists(_FMT) and open(_FMT).read().strip() == "zaman"
-ZAMAN_NOTU = "3D animasyon · temsilidir."
+AI_NOTE = "Görseller ve ses yapay zekâ ile üretildi. Olaylar kaynaklara dayanır; kanıtlanmamış iddialar videoda belirtilir."
 
 
 import time as _t
@@ -49,23 +51,9 @@ def save_state(st):
     json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 
-def _zaman_ep(path):
-    ep = json.load(open(path, encoding="utf-8"))
-    ep.setdefault("title", ep.get("baslik", ep["id"]))
-    ep.setdefault("caption", ep.get("aciklama", ""))
-    return ep
-
-
 def queue():
-    st = load_state()
-    done = {p["id"] for p in st["posted"]} | set(st.get("atlanan", []))
+    done = {p["id"] for p in load_state()["posted"]}
     eps = []
-    if ZAMAN:
-        for path in sorted(glob.glob(os.path.join(ROOT, "zaman", "bolumler", "Z*.json"))):
-            ep = _zaman_ep(path)
-            if ep["id"] not in done and not ep.get("skip"):
-                eps.append((os.path.relpath(path, ROOT), ep))
-        return eps
     for path in sorted(glob.glob(os.path.join(ROOT, "episodes", "[0-9]*.json"))):
         ep = json.load(open(path, encoding="utf-8"))
         if ep["id"] not in done and not ep.get("skip"):
@@ -74,10 +62,6 @@ def queue():
 
 
 def find(eid):
-    if ZAMAN and eid.startswith("Z"):
-        p = os.path.join(ROOT, "zaman", "bolumler", f"{eid}.json")
-        if os.path.exists(p):
-            return p, _zaman_ep(p)
     for path in glob.glob(os.path.join(ROOT, "episodes", f"{eid}_*.json")):
         return path, json.load(open(path, encoding="utf-8"))
     sys.exit(f"bölüm yok: {eid}")
@@ -98,10 +82,6 @@ def cmd_status(_):
 
 def cmd_pick_prepare(_):
     forced = os.environ.get("FORCE_ID", "").split()
-    if forced and ZAMAN and forced[0].startswith("Z"):
-        set_output("zaman_id", forced[0])
-        set_output("id", "")
-        return
     if forced:
         path, ep = find(forced[0])
         set_output("id", ep["id"])
@@ -115,18 +95,8 @@ def cmd_pick_prepare(_):
         print(f"Önceden hazır {ahead} bölüm var, yeni üretim gerekmiyor.")
         set_output("id", "")
         return
-    if ZAMAN:
-        ahead = int(os.environ.get("ZAMAN_AHEAD", "3"))
-        if sum(1 for _, ep in q if ep["id"] in ready) >= ahead:
-            print(f"Önceden hazır {ahead} Zaman bölümü var.")
-            set_output("id", "")
-            return
     for path, ep in q:
         if ep["id"] not in ready:
-            if ZAMAN:  # 3D render ayrı iş akışında (zaman-render.yml)
-                set_output("zaman_id", ep["id"])
-                set_output("id", "")
-                return
             set_output("id", ep["id"])
             set_output("path", path)
             return
@@ -150,8 +120,6 @@ def cmd_pick_publish(_):
         print("::error::Sırada bölüm yok!")
         sys.exit(1)
     eid = q[0][1]["id"]
-    if q[0][1].get("dal"):
-        eid = dal_sec(q)
     if eid not in ready:
         print(f"::error::Sıradaki bölüm ({eid}) henüz hazır değil.")
         set_output("id", "")
@@ -159,50 +127,8 @@ def cmd_pick_publish(_):
     set_output("id", eid)
 
 
-def kardesler(q, ep):
-    """Aynı gecenin dalları (ör. 102A ve 102B): sayısal önek aynı, "dal" alanı dolu."""
-    on = re.match(r"\d+", ep["id"]).group(0)
-    return [e for _, e in q if e.get("dal") and re.match(r"\d+", e["id"]).group(0) == on]
-
-
-def dal_sec(q):
-    """Önceki paylaşılan bölümün yorumlarındaki A/B oylarına göre bu gecenin dalını seç."""
-    ep = q[0][1]
-    dallar = {e["dal"]: e["id"] for e in kardesler(q, ep)}
-    st = load_state()
-    onceki = st["posted"][-1] if st["posted"] else None
-    sonuc = None
-    if onceki and onceki.get("media_id") and os.environ.get("IG_ACCESS_TOKEN"):
-        try:
-            sys.path.insert(0, os.path.join(ROOT, "tools"))
-            import oy_say
-            sonuc = oy_say.oylar(onceki["media_id"])
-            print(f"Oylar ({onceki['id']}): A={sonuc['A']} B={sonuc['B']} (toplam yorum {sonuc['toplam_yorum']})")
-        except Exception as e:  # noqa: BLE001
-            print(f"::warning::Oylar okunamadı: {e}")
-    if sonuc and sonuc["A"] != sonuc["B"]:
-        harf = "A" if sonuc["A"] > sonuc["B"] else "B"
-    else:
-        harf = ep.get("varsayilan", "A")
-        print(f"Oy yok/berabere: varsayılan dal {harf}")
-    if harf not in dallar:
-        harf = sorted(dallar)[0]
-    secilen = dallar[harf]
-    set_output("atlanan", " ".join(v for k, v in dallar.items() if v != secilen))
-    set_output("oy", json.dumps(sonuc or {}, ensure_ascii=False))
-    print(f"Seçilen dal: {secilen}")
-    return secilen
-
-
 def caption(ep):
-    if ep["id"].startswith("Z"):
-        from zaman import muzik_sec
-        return f"{ep['caption']}\n\n{ZAMAN_NOTU}\n{muzik_sec.kredi(ep)}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
-    ek = ""
-    if ep.get("secim"):
-        ek = (f"\n\nSen olsan ne yapardın?\nA) {ep['secim']['A']}\nB) {ep['secim']['B']}\n"
-              "Yorumlara A ya da B yaz 👇 En çok seçilen yol yarın akşam gerçek olacak.")
-    return f"{ep['caption']}{ek}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    return f"{ep['caption']}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 
 def cmd_caption(a):
@@ -320,15 +246,6 @@ def cmd_publish(a):
     import publisher
     _, ep = find(a.id)
     res = paylas_tekrarli(publisher, a.video_path, a.video_url, caption(ep))
-    st = load_state()
-    if ep.get("dal"):
-        q = queue()
-        st0 = load_state()
-        st0.setdefault("atlanan", [])
-        for e in kardesler(q, ep):
-            if e["id"] != ep["id"] and e["id"] not in st0["atlanan"]:
-                st0["atlanan"].append(e["id"])
-        save_state(st0)
     st = load_state()
     st["posted"].append({"id": ep["id"], "title": ep["title"], "date": today_tr(), "slot": saat_kapisi.gecerli_slot()[0] or "",
                          "media_id": res["media_id"], "permalink": res.get("permalink")})

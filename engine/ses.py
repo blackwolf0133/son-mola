@@ -1,4 +1,4 @@
-"""Kayıp Vakalar seslendirme + gerilim müziği.
+"""Zaman Durağı seslendirme + gerilim müziği.
 Gemini TTS (bölüm başına TEK istek, sahnelere bölünür). Gemini olmazsa bölümün tamamı Piper ile okunur
 (yarım yamalak karışık ses olmaz). Müzik tamamen sentetik (telifsiz) karanlık bir uğultu."""
 import os

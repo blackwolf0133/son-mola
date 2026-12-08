@@ -1,72 +1,36 @@
-# SON MOLA · "Sen olsan?" — senaryo formatı (19 Kasım 2026)
+# Zaman Durağı · suç dosyası formatı (8 Aralık 2026)
 
-Kanal 19 Kasım'da yeniden kuruldu (kullanıcı kararı). Örnek alınan hesaplar: @yasenolsaydin.tr (17 bin) ve
-@kaderini.sec (10 bin). Onlardan alınan şey SADECE format: ikinci şahıs anlatım ("Kapıyı açtın…"), sonda A/B
-seçimi, yorum oylarıyla devam eden mini dizi, Türk gündelik mekânları, telefon ekranı ters köşeleri.
-ASLA alınmayacaklar: hikâyeleri, olay örgüleri, karakter adları (Nermin Teyze, Ramazan Efendi, Hüsnü amca…),
-dizi adları (Sakın Kapıyı Açma, Sığınak, Maç Gecesi, Fener, Gece Treni, Saklan, Kara Burun…), metinleri.
+Kanal: dünyaca bilinen, kaynaklarla doğrulanmış gerçek suç dosyaları, dedektif/FBI soruşturmaları. Karanlık "film noir" çizimler, gerilimli Gemini anlatıcı (Charon), sentetik gerilim müziği.
+Her gün 1 Reel. Hedef: her cümlenin sonunda izleyicide "peki ya sonra?" dedirtmek. Video 70-85 sn, 9-10 sahne (toplam 165-185 kelime).
 
-## Neden tutuyor (veriler, 19 Kasım)
-- yasenolsaydin en iyi: "Gece 3'te komşundan mesaj: 'Kapının önündeyim. Aç artık.' Ama telefonu sendeydi…"
-  53 bin beğeni, 2.514 yorum. kaderini.sec en iyi: "Bütün sirenler çalıyor. Çarpmaya 15 dakika." 33 bin beğeni.
-- HER ZAMAN dizinin 1. bölümü patlıyor; sonraki bölümler 5-10 kat düşüyor. Bu yüzden:
-  * 1. gece TEK BAŞINA çarpıcı olmalı (en güçlü fikir, en güçlü ters köşe 1. gecede).
-  * Diziler KISA: 3-4 gece. Sonra yeni dizi (yeni 1. bölüm = yeni patlama şansı).
-- Yorum (A/B) en güçlü sinyal; seçim gerçekten zor ve ikisi de korkutucu olmalı.
-
-## Mekân ve ton
-Gece, Türkiye, sıradan hayat: gece otobüsü molası, dinlenme tesisi, benzinlik, son metro/marmaray, apartman
-(site WhatsApp grubu, kapıcı, komşu), kurye, gece vardiyası (hastane, fabrika, otel resepsiyonu), taksi, köy yolu,
-yayla evi, deprem çadırı değil (gerçek acılar yok). Doğaüstü ya da gerilim olabilir; tehlike asla açık gösterilmez,
-ima edilir (silüet, ses, mesaj, boş koltuk). Kan, şiddet, intihar, gerçek kişi/firma/marka adı YOK.
-Dinî unsurlar (cin, ezan, mezarlık) olabilir ama alay yok, hüküm/ayet yok.
-
-## Dizi ve bölüm kimlikleri (ÇOK ÖNEMLİ — robot buna göre çalışır)
-- Dizi numarası yüzler basamağı: 1. dizi 1xx, 2. dizi 2xx, 3. dizi 3xx …
-- 1. gece: `N01` (tek dosya, dal yok). Sonraki her gece İKİ dosya: `N02A` ve `N02B`, `N03A`/`N03B`, `N04A`/`N04B`.
-- `A` dalı = bir önceki gecenin A seçimi yapılmış hâli, `B` dalı = B seçimi yapılmış hâli.
-- Dallar bir sonraki gece için AYNI noktada birleşir: N02A ile N02B farklı yaşanır ama ikisi de aynı yeni seçimle
-  (aynı "secim" alanı) biter. Böylece her gece için sadece 2 dosya yazılır.
-- Robot seçimli gecede bir önceki videonun yorumlarındaki A/B oylarını sayar, çoğunluk dalını paylaşır.
-  Beraberlik/oy yoksa "varsayilan" (yoksa A). Öbür dal otomatik atlanır.
-- Son gece (final) dosyalarında "secim" YOK; "son_kart": "SON", "son_alt": "Yeni hikâye yarın akşam".
-- Dosya adı: `episodes/101_kisa_ad.json`, `episodes/102A_kisa_ad.json` …; "id" alanı dosya adının başıyla aynı.
-
-## JSON alanları
+## Dosya (`episodes/NNN_kisa_ad.json`, id 3 haneli sayı: 201, 202...)
 ```json
 {
-  "id": "102A", "slug": "lokanta", "title": "Lokanta", "dizi_adi": "Son Sefer", "gece": 2, "dal": "A",
-  "seed": 51021, "kanca_yazi": "En fazla 6 kelime…",
-  "scenes": [ {"text": "…", "prompt": "English, concrete…", "sis": 0.2, "sicak": false,
-               "telefon": {"baslik": "Grup adı", "alt": "38 kişi",
-                           "mesajlar": [{"kim": "Kişi", "metin": "…"}, {"ben": true, "metin": "…"}],
-                           "bildirim": "Kimden: kısa mesaj"}} ],
-  "secim": {"A": "kısa eylem (≤ 5 kelime)", "B": "kısa eylem (≤ 5 kelime)"},
-  "varsayilan": "A",
-  "caption": "Kanca cümlesi + 1 cümle. 😨", "hashtags": ["#…", "#…", "#…", "#…", "#sonmola"]
+ "id": "203", "slug": "kisa_ad", "title": "Kısa Başlık", "seed": 2203,
+ "kanca_yazi": "En fazla 8 kelime, cevap vermeyen merak cümlesi",
+ "scenes": [{"text": "Seslenen ve ekranda yazan Türkçe cümle(ler).", "prompt": "English scene description", "yer": "Yer, Ülke · Yıl", "sis": 0.3, "sicak": true}],
+ "son_kart": "FAİL MEÇHUL", "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "Kanca + 1-2 cümle + doğruluk notu\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": ["#konu", "#sucdosyası", "#...", "#...", "#zamanduragi"]
 }
 ```
-- "dal" sadece A/B dosyalarında. "secim" final dışındaki her bölümde.
-- `caption`'a A/B satırlarını ve "yorumlara yaz" çağrısını YAZMA: robot "secim"den kendisi ekler.
-- `telefon` her bölümde 1-3 sahnede olsun (grup mesajları, bilinmeyen numara, kendi numarandan mesaj, konum,
-  sesli mesaj bildirimi…). Mesajlar kısa (≤ 14 kelime), en fazla 4 mesaj; "bildirim" tek satır gibi kısa.
-  Telefon varken sahnenin `prompt`'u sade bir arka plan olsun (telefon ortayı kaplıyor).
+`son_kart`: çözülmemiş vakada "FAİL MEÇHUL", çözülmüş/mahkûm vakada "DOSYA KAPANDI", kanıtı eksik vakada "DOSYA HÂLÂ AÇIK".
 
-## Uzunluk ve yapı
-- 9-11 sahne, toplam 120-150 kelime (~60-75 sn).
-- 1. sahne KANCA: sonucu ele vermeyen en ürpertici an, ≤ 14 kelime, ikinci şahıs. `kanca_yazi` ekranda büyük.
-  İlk 2 saniyede soru ya da imkânsız bir durum: "Otobüs hiç yola çıkmamış. Peki sen neyin içindeydin?"
-- 2. sahne: saat + yer, tek cümle ("Gece iki kırk. Issız bir dinlenme tesisi.").
-- Gelişme: tuhaflık büyür, en az bir telefon ters köşesi.
-- Son sahne: iki seçeneği söyleyen soru ("Sen olsan ne yapardın? Lokantaya mı girerdin, yoksa tıra mı el sallardın?").
-- A/B dallarının 1. sahnesi seçimi hatırlatır: "Lokantaya girdin." / "Tıra el salladın." (kanca gibi çarpıcı).
-- `text` ve `say`: sayılar ve saatler yazıyla ("gece üç kırk"), çünkü ses modeli rakamı bozabilir; telefon
-  mesajlarında rakam serbest.
+## Anlatım ("ya sonra?" kuralları, ZORUNLU)
+1. İlk cümle: şok eden ya da merak açan kanca (tarih/yer/isimle başlama). Örn. "Bir adam 200 bin dolarla uçaktan atladı. Neden bulunamadı?"
+2. Her sahnenin SON cümlesi bir döngü açar: soru ("Ama bu ad bile gerçek miydi?"), tehdit ("Ama asıl plan başkaydı."), ters köşe ("Sonra bir çocuk bir şey buldu."). Sahne tek başına bitmez, bir sonrakini çağırır. Sırayla: kanca → suç → ilk ipucu → plan/yöntem → dönüm noktası → soruşturma (dedektif, FBI, polis; ne buldular, ne bulamadılar) → beklenmedik delil → bugünkü durum → kanıtlanan şu / cevapsız soru.
+3. Cümleler kısa (8-14 kelime). Sıfat yığma, tekrar yok. Sayılar/tarihler doğru ve kaynaklı.
+4. Son sahne: cevapsız tek soru + izleyicinin birine göndermesi için doğal bir sebep ("Bunu ... arkadaşına gönder."). Caption'a ek çağrı yok.
+5. Dürüstlük: kanıtlanan ile iddia/teori açıkça ayrılır ("anlatılana göre", "kanıtlanamadı"). Şüpheli ismi verme; hayattaki kişiye suç atfetme; mahkûmiyeti olmayan kimseyi suçlu gösterme.
+
+## Konu ve güvenlik kuralları
+- Vakalar: dünyaca bilinen, kaynaklarla doğrulanmış, ağırlıkla çözülmüş ya da tarihî/çözülememiş büyük dosyalar (kaçışlar, soygunlar, kaçırmalar, casusluk, dedektif hikâyeleri, kayıp sanat eserleri, sahtecilik, seri olmayan ilginç vakalar). Çocuk mağdurlu, cinsel suç içeren, aile yası taze (son ~30 yıl) olan, Türkiye'de yakın tarihli vakalar YOK.
+- Kan, ceset, yara, işkence, ayrıntılı yöntem tarifi (silah/bomba/zehir yapımı) YOK; suç "nasıl yapılır" öğretmez. Mağdur ve ölenlere saygılı dil.
+- Her doğruluk: tarih, yer, isim, sayı EN AZ 2 güvenilir kaynaktan (FBI/polis arşivi, National Archives, Britannica, History, büyük haber kurumları). Emin olmadığın bir cümleyi yazma.
+- Gerçek kişilerin yüzü/portresi istenmez; kişiler arkadan, silüet, gölgede. Yazı/tabela isteme. Başka kanalların metnini kopyalama.
 
 ## Çizim
-- `prompt` İngilizce, somut, karanlık; yüz yok (arkadan, silüet, uzaktan), yazı/tabela/numara yok, kan yok.
-- Türkiye ayrıntısı: dinlenme tesisi, çay bardağı, apartman koridoru, kapı zili paneli, minibüs, taksi, köy evi.
-- Doğaüstü varlık ASLA net çizilmez: gölge, silüet, sis, cam yansıması.
+FLUX.2-klein-4B (CPU), stil `engine/scenes.py` içinde: film noir, düşük anahtar ışık, koyu turkuaz gölge + tek sıcak amber ışık, grenli. Prompt İngilizce, 1-2 cümle, somut: yer, nesne, ışık. `sis` 0-0.5, `sicak:true` mum/lamba sahnelerinde. `yer` sol üst etiket.
 
-## Kopyalama kontrolü
-Yazmadan önce örnek hesapların son paylaşımlarına (Rakip inceleme) bak; benzer bir öncül görürsen değiştir.
+## Ses
+Gemini TTS, ses `assets/voice/gemini_ses` (Charon). Tek istekte bölümün tamamı okunur; noktalama gerilim ritmini verir (kısa cümle, nokta, duraklama).

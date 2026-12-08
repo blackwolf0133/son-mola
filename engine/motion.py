@@ -1,4 +1,4 @@
-"""Kayıp Vakalar (Bir Satır Hayat motorundan): durağan sahne görsellerine hareket katar.
+"""Zaman Durağı (Bir Satır Hayat motorundan): durağan sahne görsellerine hareket katar.
 
 - 2.5D parallax: derinlik haritasıyla (Depth Anything V2 Small, yoksa basit tahmin) ön plan ve arka plan
   farklı hızda kayar, kamera yavaşça yakınlaşır.
