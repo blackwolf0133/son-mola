@@ -39,7 +39,7 @@ def header(ep):
     im = Image.new("RGB", (W, H), (6, 7, 10))
     d = ImageDraw.Draw(im)
     f1 = font(30)
-    t1 = "K A Y I P   V A K A L A R"
+    t1 = "Z A M A N   D U R A Ğ I"
     d.text(((W - d.textlength(t1, font=f1)) / 2, 52), t1, font=f1, fill=RED)
     size = 54
     t2 = tr_upper(f"Dosya #{int(ep['id']):03d} · {ep['title']}")
