@@ -1,0 +1,82 @@
+{
+ "id": "207",
+ "slug": "piltdown",
+ "title": "Sahte Ata",
+ "seed": 2207,
+ "kanca_yazi": "Bir kafatası bilimi kırk yıl kandırdı",
+ "scenes": [
+  {
+   "text": "Bir kafatası, insanlığın tarihini değiştirdi. Bilim dünyası onu onlarca yıl tartıştı. Oysa ortada ustaca kurulmuş büyük bir tuzak vardı. Peki kimin?",
+   "prompt": "An old brown skull fragment on dark velvet in a museum case lit by one narrow warm beam, no blood, scientific specimen",
+   "yer": "İngiltere · 1912",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Bin dokuz yüz on ikide amatör araştırmacı Charles Dawson, bir çakıl yatağında bulunan kemikleri British Museum'dan bir uzmana ulaştırdı. Peki gerçekte ne bulmuştu?",
+   "prompt": "A man in an Edwardian coat and hat seen from behind digging in a gravel pit at dusk with a small hammer",
+   "yer": "Piltdown, Sussex · 1912",
+   "sis": 0.3
+  },
+  {
+   "text": "Londra'da büyük bir açıklama yapıldı: Yaklaşık beş yüz bin yıllık, maymunla insan arasındaki kayıp halka. Herkes ikna oldu mu?",
+   "prompt": "A packed Edwardian scientific lecture hall in shadow, silhouettes facing a lit table with a covered specimen",
+   "yer": "Londra · Aralık 1912",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Hayır. Bazı uzmanlar baştan beri çene ile kafatasının aynı canlıya ait olmadığını düşündü. Ama kanıtlayacak yöntem yoktu.",
+   "prompt": "Two separate bone fragments, a jaw and a skull piece, lying apart on a dark laboratory table with calipers",
+   "yer": "Şüpheler",
+   "sis": 0.15
+  },
+  {
+   "text": "Yıllar geçti. Dünyanın başka yerlerinde bulunan fosiller, Piltdown'la bir türlü uyuşmuyordu. Derken bilim insanlarının eline yepyeni bir test geçti.",
+   "prompt": "A 1920s study full of fossil drawers and rolled maps at night, one desk lamp",
+   "yer": "1920'ler ve sonrası",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Bin dokuz yüz kırk dokuzdaki flor testi, kemiklerin sanılandan çok daha genç olduğunu gösterdi. Peki bunlar neydi?",
+   "prompt": "A mid century laboratory with glass flasks and a scientist silhouette holding a test tube against a lamp",
+   "yer": "Londra · 1949",
+   "sis": 0.1
+  },
+  {
+   "text": "Bin dokuz yüz elli üçte oyun bozuldu. Kafatası insandı, çene ise orangutana benziyordu. Kemikler boyanmış, dişler törpülenmişti. Peki bunu kim yapmıştı?",
+   "prompt": "Extreme close up of a metal file, a dish of brown stain and an old tooth on a dark workbench",
+   "yer": "1953 · sahtekârlık",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Dawson bin dokuz yüz on altıda ölmüştü. İki bin on altıdaki bir araştırma, parmağın en çok onu gösterdiğini söyledi.",
+   "prompt": "A dusty empty Edwardian desk with scattered bone fragments, magnifier and an old coat on the chair, cold light",
+   "yer": "Bilimsel inceleme · 2016",
+   "sis": 0.25
+  },
+  {
+   "text": "Yine de tek başına mıydı, neden yaptı? Kesin cevap yok. Bunu, internette gördüğü her şeye inanan arkadaşına gönder.",
+   "prompt": "A skull specimen box closing in a dark museum storeroom, long shadows of shelves",
+   "sis": 0.3
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1912'de duyurulan Piltdown Adamı 'kayıp halka' sanıldı. 1953'te sahte olduğu açıklandı. Peki kim yaptı? 💀\n\nAnlatım kaynaklara dayanır; Dawson güçlü şüphelidir, tek fail olduğu ve nedeni kesin olarak kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#piltdownadamı",
+  "#sucdosyası",
+  "#bilimsahtekarlığı",
+  "#tarihigizemler",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://www.nhm.ac.uk/our-science/services/library/collections/piltdown-man",
+  "https://www.nhm.ac.uk/discover/news/2016/august/piltdown-man-charles-dawson-likely-fraudster.html",
+  "https://www.britannica.com/topic/Piltdown-man",
+  "https://www.pbs.org/wgbh/aso/databank/entries/do53pi.html"
+ ]
+}

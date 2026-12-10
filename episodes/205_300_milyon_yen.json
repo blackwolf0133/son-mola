@@ -1,0 +1,90 @@
+{
+ "id": "205",
+ "slug": "300_milyon_yen",
+ "title": "Sahte Polis",
+ "seed": 2205,
+ "kanca_yazi": "Polis sandılar. Üç yüz milyon yen gitti.",
+ "scenes": [
+  {
+   "text": "Tek kurşun atmadan, yaklaşık üç yüz milyon yen çaldı. Silahı bir yol fişeğiydi. Peki bunu nasıl başardı?",
+   "prompt": "A lit red road flare smoking on a wet empty asphalt road at night next to the wheel of a dark 1960s sedan, no people",
+   "yer": "Tokyo, Japonya · 1968",
+   "sis": 0.3,
+   "sicak": true
+  },
+  {
+   "text": "On Aralık bin dokuz yüz altmış sekiz. Dört banka çalışanı, bir fabrikanın yıl sonu ikramiyelerini taşıyordu. Yolda biri onları bekliyordu.",
+   "prompt": "A dark 1960s Japanese sedan driving on a rainy morning road with metal cases visible in the open trunk reflection, long shadows",
+   "yer": "Fuçu · 10 Aralık 1968",
+   "sis": 0.3
+  },
+  {
+   "text": "Motosikletli bir polis arabayı durdurdu. Banka müdürünün evinin havaya uçurulduğunu söyledi. Arabada da dinamit olabilirdi.",
+   "prompt": "A motorcycle officer in a 1960s uniform and helmet seen from behind stopping a dark sedan on a rainy road beside a long high wall",
+   "yer": "Fuçu Hapishanesi yanı",
+   "sis": 0.3
+  },
+  {
+   "text": "Çalışanlar inandı, çünkü müdüre daha önce tehdit mektupları gelmişti. Polis aramak için arabanın altına girdi. Sonra?",
+   "prompt": "A uniformed silhouette crouching to look under a dark sedan on a rainy road, four figures stepping back at a distance",
+   "yer": "Sabah · yağmur",
+   "sis": 0.35
+  },
+  {
+   "text": "Duman ve alevler yükseldi. Polis, patlayacak diye bağırdı. Herkes kaçtı. O ise direksiyona geçip gözden kayboldu.",
+   "prompt": "Thick smoke and red flare light bursting from under a sedan, silhouettes running away along a high wall",
+   "yer": "Fuçu · o an",
+   "sis": 0.35,
+   "sicak": true
+  },
+  {
+   "text": "Duman bir fişektendi. Polis de sahteydi. Üstelik arkasında yüz yirmi parça delil bırakmıştı. Yakalanması an meselesi değil miydi?",
+   "prompt": "An abandoned old motorcycle and a hunting cap lying on a wet road beside a burnt out flare, grey dawn, no people",
+   "yer": "Olay yeri",
+   "sis": 0.25
+  },
+  {
+   "text": "Hayır. Delillerin çoğu sıradan eşyalardı; polisi oyalıyordu. Listeye yüz on bin şüpheli girdi. Yine de iz kaybolmuştu.",
+   "prompt": "A huge dark police archive room with towering stacks of folders and one detective silhouette at a desk lamp",
+   "yer": "Tokyo Polisi",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Soruşturmaya yaklaşık yüz yetmiş bin polis katıldı. Yedi yıl geçti. Aralık bin dokuz yüz yetmiş beşte ceza zamanaşımı doldu.",
+   "prompt": "An old wall clock and a faded city map full of pins in a dim empty police office, dust in a single light beam",
+   "yer": "Tokyo · Aralık 1975",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Artık itiraf etse bile ceza almayacaktı. Ama gerçek fail olduğunu kanıtlayan kimse çıkmadı. Peki kimdi o adam?",
+   "prompt": "A silhouette of a motorcycle rider fading into thick fog on an empty road, red tail light",
+   "yer": "Japonya · bugün",
+   "sis": 0.45
+  },
+  {
+   "text": "Bir yol fişeğiyle tarihe geçen adam, belki hayatını sessizce yaşadı. Bunu, her polise hemen inanan arkadaşına gönder.",
+   "prompt": "A burnt out road flare lying alone on a dark wet road under one street lamp",
+   "sis": 0.3,
+   "sicak": true
+  }
+ ],
+ "son_kart": "FAİL MEÇHUL",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1968'de Tokyo'da sahte bir polis, bir yol fişeğiyle yaklaşık 294 milyon yeni alıp kayboldu. Kim olduğu hâlâ bilinmiyor. 🏍️\n\nAnlatım kaynaklara dayanır; failin kimliği kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#300milyonyen",
+  "#sucdosyası",
+  "#büyüksoygun",
+  "#japonya",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/300_million_yen_robbery",
+  "https://www.scmp.com/news/asia/east-asia/article/2177413/who-was-mysterious-motorcyclist-behind-infamous-japanese-heist",
+  "https://unseen-japan.com/300-million-yen-heist-japan/",
+  "https://moneyweek.com/363610/10-december-1968-the-300-million-yen-robbery",
+  "https://www.tokyoweekender.com/japan-life/5-of-japans-most-famous-unsolved-crimes/"
+ ]
+}

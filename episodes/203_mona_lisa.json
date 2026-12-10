@@ -1,0 +1,91 @@
+{
+ "id": "203",
+ "slug": "mona_lisa",
+ "title": "Duvardaki Boşluk",
+ "seed": 2203,
+ "kanca_yazi": "Mona Lisa iki yıl kimin sandığındaydı?",
+ "scenes": [
+  {
+   "text": "Dünyanın en ünlü tablosu duvardan kayboldu. Ve bir gün boyunca kimse alarm vermedi. Nasıl?",
+   "prompt": "An empty space on a dim museum wall with four iron hooks and a faint lighter rectangle where a painting hung, one warm lamp, no people",
+   "yer": "Louvre, Paris · 1911",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Ağustos bin dokuz yüz on bir. Beyaz müze önlüğü giymiş bir adam, Mona Lisa'yı duvardan indirdi. Peki onu dışarı nasıl çıkaracaktı?",
+   "prompt": "A man in a long white work smock seen from behind in a dark empty museum gallery at early morning, lifting a small framed panel from the wall",
+   "yer": "Paris · Ağustos 1911",
+   "sis": 0.2
+  },
+  {
+   "text": "Servis merdiveninde çerçeveyi söktü, tabloyu sakladı. Ama çıkış kapısı kilitliydi. Kapıyı açan, onu çalışan sanan bir tesisatçıydı.",
+   "prompt": "A narrow dark service stairwell with an abandoned empty ornate frame leaning on the steps, a half open heavy door with a slice of amber light",
+   "yer": "Louvre · servis merdiveni",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Ertesi gün müze karıştı. Polis herkesin peşine düştü, ünlü ressam Picasso bile sorgulandı. Oysa asıl hırsız çok daha yakındaydı.",
+   "prompt": "Silhouettes of police officers in 1910s uniforms rushing through a long dark museum corridor with lanterns",
+   "yer": "Paris · soruşturma",
+   "sis": 0.25
+  },
+  {
+   "text": "Camda bir parmak izi kalmıştı. Hırsız, Louvre'da daha önce çalışmış Vincenzo Peruggia'ydı. Peki polis neden onu yakalayamadı?",
+   "prompt": "Close up of a pane of glass on a dark desk with one glowing fingerprint under a magnifying glass, a single lamp",
+   "yer": "Louvre · ilk ipucu",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Onu iki kez sorguladılar. Ama ciddi bir şüpheli saymadılar. Tablo ise küçücük odasında, bir sandığın içindeydi.",
+   "prompt": "A tiny dark rented room in 1912 Paris, an old wooden trunk under the bed, the shadow of a police officer falling across the floor",
+   "yer": "Paris · bir oda",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "İki yıl sonra Floransalı bir sanat tüccarına mektup geldi. İmza: Leonardo. Mona Lisa'yı satmaya hazır olduğunu yazıyordu.",
+   "prompt": "An opened old letter and envelope on an antique dealer's desk at night, no readable text, a brass lamp and magnifier",
+   "yer": "Floransa, İtalya · 1913",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Tüccar polise haber verdi. Peruggia, Aralık bin dokuz yüz on üçte yakalandı. Tablo sağlamdı. Ama savunması herkesi şaşırttı.",
+   "prompt": "An old wooden trunk opened in a dim 1910s hotel room, a flat wrapped panel inside red cloth, silhouettes of two policemen at the door",
+   "yer": "Floransa · Aralık 1913",
+   "sis": 0.2
+  },
+  {
+   "text": "Tabloyu ait olduğu yere, İtalya'ya getirdiğini söyledi. Yaklaşık yedi ay yattı. Mona Lisa ise Louvre'a döndü; artık çok daha ünlüydü.",
+   "prompt": "A crowd of silhouettes in hats gathered before a small framed painting glowing on a dark museum wall, seen from behind",
+   "yer": "Paris · Ocak 1914",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Sence o bir vatansever miydi, yoksa sadece bir hırsız mı? Bunu, müze gezmeyi seven arkadaşına gönder.",
+   "prompt": "A lone silhouette standing in a dark empty museum hall facing a single lit frame turned at a sharp angle so its picture is not visible",
+   "sis": 0.3
+  }
+ ],
+ "son_kart": "DOSYA KAPANDI",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1911'de Mona Lisa Louvre'dan kayboldu ve iki yılı aşkın süre bulunamadı. Hırsız, polisin sorguladığı bir adamdı. 🕵️\n\nAnlatım kaynaklara dayanır; hırsızlığın arkasındaki niyet tartışmalıdır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#monalisa",
+  "#sucdosyası",
+  "#louvre",
+  "#sanathırsızlığı",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous",
+  "https://www.history.com/this-day-in-history/december-12/mona-lisa-recovered-in-florence",
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "https://www.historyhit.com/theft-mona-lisa/",
+  "https://europeanhistory.substack.com/p/1911-the-handyman-who-walked-out"
+ ]
+}

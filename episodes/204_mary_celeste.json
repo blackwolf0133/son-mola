@@ -1,0 +1,89 @@
+{
+ "id": "204",
+ "slug": "mary_celeste",
+ "title": "Boş Gemi",
+ "seed": 2204,
+ "kanca_yazi": "Gemi sağlamdı. Peki herkes neredeydi?",
+ "scenes": [
+  {
+   "text": "Okyanusun ortasında bir gemi buldular. Eşyalar yerindeydi, yiyecek duruyordu. Ama içinde tek bir insan yoktu. Neden?",
+   "prompt": "A wooden two masted sailing ship drifting alone on a dark grey ocean with torn sails, no one on deck, wide shot",
+   "yer": "Atlas Okyanusu · 1872",
+   "sis": 0.35
+  },
+  {
+   "text": "Mary Celeste, Kasım bin sekiz yüz yetmiş ikide New York'tan Cenova'ya yola çıktı. Gemide on kişi vardı. Yükü ise tehlikeliydi.",
+   "prompt": "A nineteenth century brigantine leaving a foggy harbor at dusk with lantern light, silhouettes of dock workers",
+   "yer": "New York · Kasım 1872",
+   "sis": 0.3,
+   "sicak": true
+  },
+  {
+   "text": "Ambarda yaklaşık bin yedi yüz fıçı alkol vardı. Kaptan Briggs'in yanında eşi ve iki yaşındaki kızı da yolculuk ediyordu.",
+   "prompt": "A dim ship cargo hold stacked with many wooden barrels, one hanging oil lantern swinging, deep shadows",
+   "yer": "Mary Celeste · ambar",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Bir ay sonra Dei Gratia adlı gemi, onu Azor Adaları açıklarında başıboş sürüklenirken gördü. Güverteye çıkanları ne bekliyordu?",
+   "prompt": "Sailors in a small rowboat approaching a silent drifting sailing ship in thick sea mist, seen from behind",
+   "yer": "Azorlar açıkları · Aralık 1872",
+   "sis": 0.45
+  },
+  {
+   "text": "Ambarda bir metre kadar su vardı. Bir pompa sökülmüştü. Filika kayıptı. Seyir kaydı ise on gün kadar önce susmuştu.",
+   "prompt": "A dismantled old wooden ship pump on a wet empty deck at twilight, a coil of rope and an empty boat mount",
+   "yer": "Güverte · ilk ipuçları",
+   "sis": 0.25
+  },
+  {
+   "text": "Cebelitarık'ta soruşturma açıldı. Başsavcı cinayetten şüphelendi; gözler denizcilere çevrildi. Peki ortada tek bir kanıt var mıydı?",
+   "prompt": "A nineteenth century courtroom in shadow, an old sword and papers on a wooden table under a single lamp, silhouettes seated",
+   "yer": "Cebelitarık · soruşturma",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Yoktu. Suç izine rastlanmadı. Korsan baskını da pek olası görünmüyordu, çünkü mallar yerli yerindeydi. Geriye ne kalıyordu?",
+   "prompt": "An untouched ship captain's cabin with an open sea chest, folded clothes and a pocket watch, cold light through a porthole",
+   "yer": "Kaptan kamarası",
+   "sis": 0.15
+  },
+  {
+   "text": "Güçlü bir ihtimale göre kaptan, geminin batacağını sandı ve filikayla ayrılma emri verdi. Ama o filika bir daha görülmedi.",
+   "prompt": "A tiny crowded lifeboat as a distant silhouette on huge dark waves, the sailing ship far behind, wide shot",
+   "yer": "Atlas Okyanusu",
+   "sis": 0.4
+  },
+  {
+   "text": "Gemi yıllarca el değiştirdi. Son kaptanı, sigorta dolandırıcılığı için onu bile bile Haiti açıklarında resife oturttu.",
+   "prompt": "A broken old wooden ship stuck on a shallow reef under a stormy evening sky, waves breaking, no people",
+   "yer": "Haiti · 1885",
+   "sis": 0.3
+  },
+  {
+   "text": "O on kişiye gerçekte ne oldu? Hâlâ kimse bilmiyor. Bunu, denizi çok seven arkadaşına gönder.",
+   "prompt": "An empty ship wheel on a foggy deck at night turning slightly, one fading lantern",
+   "sis": 0.45,
+   "sicak": true
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1872'de Mary Celeste okyanusta bomboş bulundu. Eşyalar yerindeydi, filika ve on kişi kayıptı. Sence ne oldu? 🌊\n\nAnlatım kaynaklara dayanır; mürettebatın akıbeti bilinmiyor, senaryolar tahmindir.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#maryceleste",
+  "#sucdosyası",
+  "#hayaletgemi",
+  "#tarihigizemler",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://www.britannica.com/topic/Mary-Celeste",
+  "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+  "https://www.history.com/articles/what-happened-to-the-mary-celeste",
+  "https://www.historyhit.com/what-happened-to-the-mary-celeste/",
+  "https://explorersweb.com/exploration-mysteries-the-mary-celeste/"
+ ]
+}
