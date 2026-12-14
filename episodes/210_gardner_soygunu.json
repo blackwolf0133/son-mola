@@ -1,0 +1,89 @@
+{
+ "id": "210",
+ "slug": "gardner_soygunu",
+ "title": "Boş Çerçeveler",
+ "seed": 2210,
+ "kanca_yazi": "Müzedeki boş çerçeveler hâlâ tablolarını bekliyor",
+ "scenes": [
+  {
+   "text": "Amerika'nın ünlü bir müzesinde boş çerçeveler duvarda asılı duruyor. İçlerindeki tablolar nerede? Hâlâ bilinmiyor.",
+   "prompt": "Large empty gilded picture frames on a dark museum wall, one warm spotlight",
+   "yer": "Boston, ABD",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "On sekiz Mart bin dokuz yüz doksanın ilk saatlerinde, polis üniformalı iki adam Boston'daki Gardner Müzesi'nin kapısını çaldı. Gerçekten polis miydiler?",
+   "prompt": "Two silhouettes in police uniforms seen from behind at a museum side door at night, wet street",
+   "yer": "18 Mart 1990",
+   "sis": 0.3
+  },
+  {
+   "text": "Değildiler. Ama görevli kapıyı açtı. İçeri alınır alınmaz güvenlik görevlilerini kelepçeleyip bağladılar. Artık müze onlarındı.",
+   "prompt": "A dark museum security desk with old monitors and an empty chair",
+   "yer": "Gardner Müzesi",
+   "sis": 0.15
+  },
+  {
+   "text": "Tam seksen bir dakika içeride dolaştılar. Kimse onları durdurmadı. Bazı tabloları çerçevelerinden kesip aldılar. Neleri seçtiler?",
+   "prompt": "A flashlight beam moving across paintings in a dark renaissance style gallery, a silhouette",
+   "yer": "Galeri",
+   "sis": 0.2
+  },
+  {
+   "text": "Vermeer'in Konser'i. Rembrandt'ın fırtınalı deniz tablosu. Toplam on üç eser. Peki değerleri ne kadardı?",
+   "prompt": "An old painting of a stormy sea in shadow with a cut canvas edge",
+   "yer": "Kayıp eserler",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Tahminlere göre beş yüz milyon doların üzerinde. Bu, tarihin en büyük sanat soygunu sayılıyor. Peki izler nereye gitti?",
+   "prompt": "A dark getaway car with headlights leaving a narrow Boston street at night",
+   "yer": "Boston",
+   "sis": 0.35
+  },
+  {
+   "text": "FBI yıllarca ipucu kovaladı. İki bin on üçte faillerin kim olduğunu bildiğini açıkladı. Ama isim vermedi. Bugüne kadar kimse yargılanmadı.",
+   "prompt": "A detective office board with strings and blank photos, a desk lamp, seen at night",
+   "yer": "FBI · 2013",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Aradan otuz yıldan fazla zaman geçti. Tablolar ise ortaya çıkmadı. Müze on üç eserin sağlam dönüşü için on milyon dolar ödül koydu.",
+   "prompt": "A sealed wooden art crate in a dusty dark warehouse under one bulb",
+   "yer": "Ödül",
+   "sis": 0.25,
+   "sicak": true
+  },
+  {
+   "text": "Çerçeveler hâlâ yerinde. Müze onları umut işareti olarak görüyor. Acaba bir gün dolacaklar mı?",
+   "prompt": "An empty ornate frame on silk wallpaper with a small chair below, soft museum light",
+   "yer": "Bugün",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Bu tablolar şu an kimin duvarında olabilir? Bunu, evinde tablo asılı olan arkadaşına gönder.",
+   "prompt": "A painting covered with a cloth in a dim attic, moonlight through a small window",
+   "sis": 0.3
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1990'da polis kılığındaki iki adam Boston'daki Gardner Müzesi'nden 13 eser çaldı. Eserler hâlâ kayıp. 🖼️\n\nAnlatım kaynaklara dayanır; faillerin kimliği mahkemede kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#gardnermüzesi",
+  "#sucdosyası",
+  "#sanatsoygunu",
+  "#fbi",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://www.fbi.gov/news/podcasts/inside-the-isabella-stewart-gardner-museum-heist",
+  "https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork",
+  "https://www.gardnermuseum.org/node/126",
+  "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+ ]
+}

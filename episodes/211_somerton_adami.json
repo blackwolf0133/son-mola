@@ -1,0 +1,88 @@
+{
+ "id": "211",
+ "slug": "somerton_adami",
+ "title": "Tamam Shud",
+ "seed": 2211,
+ "kanca_yazi": "Cebinde iki kelime vardı. Adı yoktu.",
+ "scenes": [
+  {
+   "text": "Sahilde bulunan bir adamın cebinden küçücük bir kâğıt çıktı. Üstünde iki kelime vardı. Ne anlama geliyordu?",
+   "prompt": "A tiny rolled scrap of paper held with tweezers under a warm desk lamp, no readable text",
+   "yer": "Avustralya · 1948",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Bir Aralık bin dokuz yüz kırk sekiz sabahı, Somerton sahilinde hayatını kaybetmiş bir adam bulundu. Kimdi?",
+   "prompt": "An empty beach at dawn with a seawall, mist, a single hat lying on the sand",
+   "yer": "Adelaide · 1 Aralık 1948",
+   "sis": 0.35
+  },
+  {
+   "text": "Üzerinde kimlik yoktu. Daha tuhafı, giysilerindeki bütün etiketler sökülmüştü. Biri onu gizlemek mi istemişti?",
+   "prompt": "A dark suit jacket with a cut out label on a table under a lamp",
+   "yer": "Delil",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Küçük bir cepteki kâğıtta Tamam Shud yazıyordu. Bu sözler, Ömer Hayyam'ın rubailerinin İngilizce çevirisinin sonundaydı. Anlamı: Sona erdi.",
+   "prompt": "An old open poetry book with a torn corner on the last page, candle light, no readable text",
+   "yer": "İpucu",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Polis halka çağrı yaptı ve o kitabı aradı. Sonunda o parçanın koptuğu kopya bir arabadan çıktı. İçinde başka ne vardı?",
+   "prompt": "A small old book lying on the back seat of a vintage open car at night",
+   "yer": "Glenelg · 1949",
+   "sis": 0.25
+  },
+  {
+   "text": "Kitabın arkasında, silik izler hâlinde beş satırlık harfler. Bir şifre gibiydi. Uzmanlar uğraştı, kimse çözemedi.",
+   "prompt": "Faint pencil indentations on paper seen under raking light, magnifying glass, no readable letters",
+   "yer": "Şifre",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Sonra Adelaide istasyonunun emanet bölümünde bir bavul bulundu. Ona ait olduğu düşünüldü. Ama adını yine vermiyordu.",
+   "prompt": "A worn brown suitcase on a shelf in a 1940s railway cloakroom, dim light",
+   "yer": "Adelaide Garı · 1949",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "İki bin yirmi birde yetkililer kimliği çözmek için mezarı açtırdı. Bir yıl sonra bir araştırmacı, saç örneklerinden DNA ile bir isim açıkladı.",
+   "prompt": "A modern dark laboratory with a DNA sample tube held by a gloved hand, teal light",
+   "yer": "2021 · 2022",
+   "sis": 0.1
+  },
+  {
+   "text": "Carl Webb, Melbourne doğumlu bir elektrik mühendisi. Araştırmacıya göre aradığımız adam oydu. Ama resmî onay yok. Ölüm nedeni de belirsiz.",
+   "prompt": "A man in a 1940s coat and hat seen from behind walking along a foggy pier",
+   "yer": "Kimlik iddiası",
+   "sis": 0.35
+  },
+  {
+   "text": "Sence o harfler ne anlatıyordu? Bunu, bulmacayı yarım bırakamayan arkadaşına gönder.",
+   "prompt": "A blank notebook with a pencil beside a cold cup of coffee on a dark desk",
+   "sis": 0.2,
+   "sicak": true
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1948'de Avustralya'da bir sahilde kimliği bilinmeyen bir adam bulundu. Cebinde küçük bir kâğıt vardı: Tamam Shud. 📜\n\nAnlatım kaynaklara dayanır; DNA ile önerilen kimlik resmen doğrulanmamıştır, ölüm nedeni belirsizdir.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#somertonadamı",
+  "#sucdosyası",
+  "#tamamshud",
+  "#çözülememişvakalar",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Somerton_Man",
+  "https://thecoldfile.com/articles/1948-somerton-man/"
+ ]
+}

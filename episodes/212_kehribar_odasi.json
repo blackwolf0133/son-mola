@@ -1,0 +1,88 @@
+{
+ "id": "212",
+ "slug": "kehribar_odasi",
+ "title": "Kayıp Oda",
+ "seed": 2212,
+ "kanca_yazi": "Koskoca bir oda savaşta ortadan kayboldu",
+ "scenes": [
+  {
+   "text": "İkinci Dünya Savaşı'nda bir oda çalındı. Tablo değil, mücevher değil, koskoca bir oda. Peki bugün nerede?",
+   "prompt": "A magnificent baroque room with glowing amber panels and candles, empty of people",
+   "yer": "Rusya · 1941",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Hikâye Prusya'da başladı. Ustalar kehribarı altın varakla birleştirdi. Kehribar panolar bin yedi yüz on altıda Rus Çarı Büyük Petro'ya hediye edildi.",
+   "prompt": "Craftsmen hands fitting glowing amber pieces onto a panel in a candlelit 18th century workshop",
+   "yer": "Prusya · 1716",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Oda sonunda Katerina Sarayı'nda parladı. İki yüzyıl sonra ise kapıya savaş dayandı.",
+   "prompt": "An ornate blue and gold Russian palace under dark war clouds at dusk",
+   "yer": "Katerina Sarayı",
+   "sis": 0.3
+  },
+  {
+   "text": "Bin dokuz yüz kırk birde Sovyetler Birliği'ni işgal eden Alman askerleri odayı otuz altı saatte söktü. Sandıklar nereye gidiyordu?",
+   "prompt": "Wooden crates being stacked in a dark stripped hall, silhouettes of soldiers from behind",
+   "yer": "1941",
+   "sis": 0.2
+  },
+  {
+   "text": "Yirmi yedi sandık Königsberg'e ulaştı. Oda kalede yeniden kuruldu ve sergilendi. Ama savaş geri dönüyordu.",
+   "prompt": "An old German castle at night with crates and a horse cart in the courtyard",
+   "yer": "Königsberg",
+   "sis": 0.3
+  },
+  {
+   "text": "Bombardıman tehdidiyle panolar yeniden söküldü. Sonra şehir ve kale harabeye döndü. Savaş bittiğinde sandıklar ortada yoktu.",
+   "prompt": "Ruins of a castle with smoke and broken arches under a dark sky, no people",
+   "yer": "Savaşın sonu",
+   "sis": 0.45
+  },
+  {
+   "text": "Yandı mı? Gemiyle mi kaçırıldı? Gizli bir sığınakta mı? Define avcıları ve uzmanlar onlarca yıl iz sürdü. Arayanlar kesin kanıt bulamadı.",
+   "prompt": "A flashlight beam in a flooded underground bunker tunnel",
+   "yer": "Teoriler",
+   "sis": 0.35
+  },
+  {
+   "text": "Derken bin dokuz yüz doksan yedide Almanya'da odaya ait taş bir mozaik çıktı. Yıllarca bir evde saklanmıştı. Hazine bulunmuş olabilir miydi?",
+   "prompt": "A small framed stone mosaic of a garden scene wrapped in cloth in a dusty attic",
+   "yer": "Bremen · 1997",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Hayır, bu parça daha yolda ayrılmıştı. İki bin üçte odanın kopyası açıldı. Asıl oda ise kayıp.",
+   "prompt": "A restorer's hands polishing a new amber panel in a bright workshop surrounded by shadow",
+   "yer": "2003",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Sence o sandıklar hâlâ bir yerde mi? Bunu, define aramaya meraklı arkadaşına gönder.",
+   "prompt": "A single closed wooden crate half buried in darkness in an old cellar",
+   "sis": 0.3
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "Kehribar Odası 1941'de Alman ordusu tarafından sökülüp götürüldü. Savaşın sonunda izi kayboldu. 🟠\n\nAnlatım kaynaklara dayanır; odanın akıbeti kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#kehribarodası",
+  "#sucdosyası",
+  "#kayıphazine",
+  "#tarihigizemler",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/history/a-brief-history-of-the-amber-room-160940121/",
+  "https://www.history.com/articles/amber-room-mystery",
+  "https://www.rferl.org/a/1084757.html",
+  "https://www.npr.org/2003/05/30/1280811/st-petersburgs-amber-room-recreated"
+ ]
+}

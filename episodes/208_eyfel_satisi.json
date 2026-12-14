@@ -1,0 +1,89 @@
+{
+ "id": "208",
+ "slug": "eyfel_satisi",
+ "title": "Satılık Kule",
+ "seed": 2208,
+ "kanca_yazi": "Bir adam Eyfel Kulesi'ni satışa çıkardı",
+ "scenes": [
+  {
+   "text": "Bir adam Eyfel Kulesi'ni sattı. Üstelik kule onun değildi. Peki alıcıyı nasıl ikna etti?",
+   "prompt": "The Eiffel Tower silhouette at night in mist, seen from below, a single warm street lamp",
+   "yer": "Paris, Fransa · 1925",
+   "sis": 0.3
+  },
+  {
+   "text": "Bin dokuz yüz yirmi beşte Victor Lustig, kendini üst düzey bir devlet görevlisi olarak tanıttı. Elinde resmî görünen mektuplar vardı. Kime gidiyorlardı?",
+   "prompt": "A man in a 1920s suit seen from behind sealing envelopes with red wax at a dark desk",
+   "yer": "Paris · 1925",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Hurda tüccarlarına. Onları lüks bir otelde topladı ve fısıldadı: Devlet kuleyi söküp satacak. Ama bu sır kalmalıydı.",
+   "prompt": "A luxurious 1920s hotel room with several men in suits seen from behind around a dark table, one lamp",
+   "yer": "Hôtel de Crillon",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Tüccarlardan biri, André Poisson, yemi yuttu. İhaleyi kazanmak için parayı ödedi. Sonra gerçeği anlayınca ne yaptı?",
+   "prompt": "A thick envelope of banknotes sliding across a polished table between two hands, amber light",
+   "yer": "Paris",
+   "sis": 0.1,
+   "sicak": true
+  },
+  {
+   "text": "Hiçbir şey. Anlatılana göre rezil olmaktan korktu ve polise gitmedi. Lustig bunu görünce akıl almaz bir karar verdi.",
+   "prompt": "A man sitting alone with his head lowered in a dark office, seen from behind, rain on the window",
+   "yer": "Paris",
+   "sis": 0.25
+  },
+  {
+   "text": "Aynı numarayı tekrar denedi. Ama bu kez polis haberdar oldu. Lustig soluğu Amerika'da aldı.",
+   "prompt": "A 1920s ocean liner leaving a harbor at night in fog, a lone man with a suitcase seen from behind",
+   "yer": "Fransa → ABD",
+   "sis": 0.35
+  },
+  {
+   "text": "Orada sahte para işine girdi. Bin dokuz yüz otuz beşte New York'ta yakalandı. Ama hapiste uzun kalmaya niyeti yoktu.",
+   "prompt": "Stacks of freshly printed banknotes and a printing press in a dark basement, single bulb",
+   "yer": "New York · 1935",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Duruşmadan hemen önce çarşaflardan ip yaptı ve pencereden indi. Cam silicisi gibi davrandı. Peki ne kadar kaçabildi?",
+   "prompt": "A rope of knotted bed sheets hanging from a high prison window against a grey city wall, a tiny silhouette climbing",
+   "yer": "Manhattan · 1935",
+   "sis": 0.3
+  },
+  {
+   "text": "Bir aya yakın. Pittsburgh'da yakalandı, toplam yirmi yıl ceza aldı ve Alcatraz'a gönderildi. Dosya böylece kapandı.",
+   "prompt": "Alcatraz island prison on a foggy bay at night with a searchlight",
+   "yer": "Alcatraz · ABD",
+   "sis": 0.35
+  },
+  {
+   "text": "Sence bu adam dahi miydi, yoksa insanlar fazla mı saftı? Bunu, her fırsata atlayan arkadaşına gönder.",
+   "prompt": "A small Eiffel Tower model on a dark desk beside a fountain pen and a blank contract",
+   "sis": 0.2,
+   "sicak": true
+  }
+ ],
+ "son_kart": "DOSYA KAPANDI",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1925'te bir dolandırıcı kendini devlet görevlisi gibi tanıtıp Eyfel Kulesi'ni hurda diye sattı. Alıcı utancından şikâyet bile etmedi. 🗼\n\nAnlatım kaynaklara dayanır; ödenen miktar kaynaklarda farklı geçtiği için verilmemiştir.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#eyfelkulesi",
+  "#sucdosyası",
+  "#dolandırıcılık",
+  "#gerçekhikaye",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/",
+  "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+  "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower",
+  "https://en.wikipedia.org/wiki/Victor_Lustig"
+ ]
+}

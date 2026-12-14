@@ -1,0 +1,86 @@
+{
+ "id": "209",
+ "slug": "flannan_feneri",
+ "title": "Boş Fener",
+ "seed": 2209,
+ "kanca_yazi": "Üç fenerci ıssız adada iz bırakmadan kayboldu",
+ "scenes": [
+  {
+   "text": "Issız bir adada üç adam vardı. Yardım geldiğinde hiçbiri yoktu. Peki nereye gitmiş olabilirlerdi?",
+   "prompt": "A lone white lighthouse on a tiny rocky island in a dark stormy sea, light off",
+   "yer": "İskoçya · 1900",
+   "sis": 0.3
+  },
+  {
+   "text": "Bin dokuz yüz yılının Aralık ayında, Atlantik'teki adanın yakınından geçen bir gemi tuhaf bir şey fark etti. Fener yanmıyordu.",
+   "prompt": "A steamship passing a dark unlit lighthouse on cliffs at night, rough waves",
+   "yer": "15 Aralık 1900",
+   "sis": 0.35
+  },
+  {
+   "text": "Yardım gemisi kötü hava yüzünden gecikti. Adaya ancak yirmi altı Aralık'ta ulaştı. Düdük çaldılar, işaret fişeği attılar. Cevap veren olmadı.",
+   "prompt": "A small relief ship approaching a cliff island in grey winter light, a flare in the sky",
+   "yer": "Flannan Adaları · 26 Aralık",
+   "sis": 0.35
+  },
+  {
+   "text": "Yedek fenerci Joseph Moore merdivenleri tırmanıp fenere girdi. İçeride lambalar temizlenmiş, mutfak toplanmıştı. Peki adamlar neredeydi?",
+   "prompt": "A tidy empty lighthouse kitchen with clean pots, a cold stove, grey window light",
+   "yer": "Fener binası",
+   "sis": 0.1
+  },
+  {
+   "text": "Bekçiler James Ducat, Thomas Marshall ve Donald McArthur kayıptı. Üstelik iki takım dış giysi de eksikti.",
+   "prompt": "Coat hooks on a stone wall with two empty hooks and one remaining coat, dim oil lamp",
+   "yer": "Fener binası",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Duvardaki yazı tahtasında son notlar duruyordu. Onlara göre on beş Aralık sabahı işler yapılmıştı. Ama batı iskelesinde korkunç bir manzara vardı.",
+   "prompt": "A chalk slate and an old logbook on a wooden desk by an oil lamp, no readable writing",
+   "yer": "Kayıt defteri",
+   "sis": 0.15,
+   "sicak": true
+  },
+  {
+   "text": "Orada her şey altüst olmuştu. Demir korkuluklar bükülmüştü. Bir tondan ağır bir kaya yerinden oynamıştı. Bunu ne yapabilirdi?",
+   "prompt": "Twisted iron railings and a huge displaced rock on a cliffside landing, sea spray",
+   "yer": "Batı iskelesi",
+   "sis": 0.35
+  },
+  {
+   "text": "Olayı inceleyen müfettiş Robert Muirhead'e göre adamlar iskeleye inmiş, dev bir dalga onları alıp götürmüştü. Ama kimse bunu görmedi.",
+   "prompt": "A gigantic dark wave rising above a rocky cliff at dusk, no people",
+   "yer": "Resmî rapor",
+   "sis": 0.4
+  },
+  {
+   "text": "Yıllar içinde yarım kalmış yemek ve devrilmiş sandalye hikâyeleri yayıldı. Oysa bu ayrıntılar bir şiirden geliyordu. Gerçek ise hâlâ denizde saklı.",
+   "prompt": "An old open poetry book beside a toppled wooden chair in a dim room",
+   "yer": "Efsane ve gerçek",
+   "sis": 0.2,
+   "sicak": true
+  },
+  {
+   "text": "Sence o gün adada gerçekte ne oldu? Bunu, fırtınada bile dışarı çıkan arkadaşına gönder.",
+   "prompt": "The lighthouse beam turning over a black ocean under heavy clouds",
+   "sis": 0.4
+  }
+ ],
+ "son_kart": "DOSYA HÂLÂ AÇIK",
+ "son_alt": "Her gün yeni bir suç dosyası",
+ "caption": "1900'de İskoçya açıklarındaki bir fenerin ışığı söndü. Adaya çıkanlar üç bekçiden hiçbirini bulamadı. 🌊\n\nAnlatım kaynaklara dayanır; dev dalga resmî değerlendirmedir, kesin olarak kanıtlanmamıştır.\n\nHer gün yeni bir suç dosyası için takip et 🗂️",
+ "hashtags": [
+  "#flannanadaları",
+  "#sucdosyası",
+  "#kayıpvakaları",
+  "#tarihigizemler",
+  "#zamanduragi"
+ ],
+ "sources": [
+  "https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/",
+  "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/",
+  "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+ ]
+}
