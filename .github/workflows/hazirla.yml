@@ -45,16 +45,44 @@ jobs:
           echo "Hazır olanlar: $READY"
           python daily.py pick-prepare
       - name: Çizim sürümünü aç
-        if: steps.sec.outputs.id != '' && inputs.sahneler == ''
+        if: steps.sec.outputs.id != '' && !startsWith(steps.sec.outputs.id, '9') && inputs.sahneler == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete "cizim-${{ steps.sec.outputs.id }}" --cleanup-tag -y --repo "${{ github.repository }}" 2>/dev/null || true
           gh release create "cizim-${{ steps.sec.outputs.id }}" --prerelease --title "Çizim ${{ steps.sec.outputs.id }}" --notes "Ara dosyalar" --repo "${{ github.repository }}"
 
+  # 9xx bölümleri: kodla çizilen diyalog videosu (azrail/), sahne çizimi gerekmez
+  diyalog:
+    needs: sec
+    if: startsWith(needs.sec.outputs.id, '9')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          sudo apt-get update -q || true
+          sudo apt-get install -y -q ffmpeg
+          pip install numpy soundfile playwright
+          python -m playwright install --with-deps chromium
+      - name: Videoyu üret ve hazır sürümüne koy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ needs.sec.outputs.id }}
+          YOL: ${{ needs.sec.outputs.path }}
+        run: |
+          mkdir -p out && python azrail/make_video.py "$YOL" "out/${ID}.mp4"
+          python daily.py caption "$ID" > notes.txt
+          gh release delete "hazir-${ID}" --cleanup-tag -y --repo "${{ github.repository }}" 2>/dev/null || true
+          gh release create "hazir-${ID}" "out/${ID}.mp4" --prerelease --title "Hazır ${ID}" --notes-file notes.txt --repo "${{ github.repository }}"
+
   ciz:
     needs: sec
-    if: needs.sec.outputs.id != ''
+    if: needs.sec.outputs.id != '' && !startsWith(needs.sec.outputs.id, '9')
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
