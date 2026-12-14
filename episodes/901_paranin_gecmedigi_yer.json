@@ -1,0 +1,48 @@
+{
+ "id": "901",
+ "title": "Paranın geçmediği yer",
+ "slot": "21:00",
+ "caption": "O kapıda paranın hiçbir değeri yok.\n\nEn son kimi \"sonra ararım\" diye erteledin?\n\nBunu görmesi gereken birine gönder 👇",
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir.",
+ "hashtags": [
+  "#hayatdersi",
+  "#aile",
+  "#animasyon",
+  "#gerçekler",
+  "#keşfet"
+ ],
+ "dil": "tr",
+ "video_basligi": "GERÇEKLER",
+ "lines": [
+  [
+   "m",
+   "Wait! Please! I can pay you. Take all of it!",
+   "Dur! Lütfen! Sana para veririm. Hepsini al!"
+  ],
+  [
+   "r",
+   "Your money has no value here.",
+   "Paranın burada hiçbir değeri yok."
+  ],
+  [
+   "m",
+   "Then give me one more year. I never had time for my family.",
+   "O zaman bir yıl daha ver. Aileme hiç vakit ayıramadım."
+  ],
+  [
+   "r",
+   "You had thousands of days. You spent them all counting.",
+   "Binlerce günün vardı. Hepsini para sayarak harcadın."
+  ],
+  [
+   "m",
+   "One minute, then. Just let me call my mother.",
+   "O zaman bir dakika. Sadece annemi arayayım."
+  ],
+  [
+   "r",
+   "She waited for your call for years.",
+   "O senin aramanı yıllarca bekledi."
+  ]
+ ]
+}

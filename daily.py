@@ -71,6 +71,9 @@ def ready_ids():
     return set(os.environ.get("READY", "").split())
 
 
+OZEL_SLOT = "21:00"  # hazır diyalog videoları: yalnız bu vakitte, "slot": "21:00" alanlı bölümler
+
+
 def cmd_status(_):
     q = queue()
     print(f"Sırada {len(q)} bölüm var.")
@@ -90,7 +93,7 @@ def cmd_pick_prepare(_):
         return
     ready = ready_ids()
     ahead = int(os.environ.get("AHEAD", "6"))  # 14 Kasım: günde 3 paylaşım -> 2 günlük stok
-    q = queue()
+    q = [x for x in queue() if x[1].get("slot") != OZEL_SLOT]  # 21:00 videoları ayrı yüklenir, burada çizilmez
     if sum(1 for _, ep in q if ep["id"] in ready) >= ahead:
         print(f"Önceden hazır {ahead} bölüm var, yeni üretim gerekmiyor.")
         set_output("id", "")
@@ -115,7 +118,12 @@ def cmd_pick_publish(_):
         set_output("id", "")
         return
     ready = ready_ids()
-    q = queue()
+    ozel = _slot == OZEL_SLOT
+    q = [x for x in queue() if (x[1].get("slot") == OZEL_SLOT) == ozel]
+    if not q and ozel:
+        print("21:00 için sırada video yok.")
+        set_output("id", "")
+        return
     if not q:
         print("::error::Sırada bölüm yok!")
         sys.exit(1)
@@ -128,7 +136,7 @@ def cmd_pick_publish(_):
 
 
 def caption(ep):
-    return f"{ep['caption']}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    return f"{ep['caption']}\n\n{ep.get('not', AI_NOTE)}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 
 def cmd_caption(a):
