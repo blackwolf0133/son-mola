@@ -1,0 +1,48 @@
+{
+ "id": "906",
+ "title": "Herkes gidiyor diye",
+ "slot": "21:00",
+ "sahne": "ucurum",
+ "lines": [
+  [
+   "adam",
+   "Stop! Look where you are going!",
+   "Durun! Önünüze bakın!"
+  ],
+  [
+   "a1",
+   "Everyone is going, so it must be the right way.",
+   "Herkes gidiyor, demek doğru yol."
+  ],
+  [
+   "adam",
+   "A road is not right just because everyone walks it.",
+   "Herkesin gitmesi onu doğru yapmaz."
+  ],
+  [
+   "a2",
+   "Wait. Where am I?",
+   "Bir dakika. Ben neredeyim?"
+  ]
+ ],
+ "video_basligi": "GERÇEKLER",
+ "son_soz": {
+  "satirlar": [
+   "Başını kaldırdın,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@zamanduragi.tr"
+ },
+ "etiket_sabit": true,
+ "dil": "tr",
+ "ses_klasoru": "azrail/ses/906",
+ "caption": "Herkesin gitmesi o yolu doğru yapmaz.\nBaşını kaldır.\n\nBunu görmesi gereken birine gönder 👇",
+ "hashtags": [
+  "#hayatdersi",
+  "#gerçekler",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

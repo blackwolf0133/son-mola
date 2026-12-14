@@ -1,0 +1,54 @@
+{
+ "id": "902",
+ "title": "Bir saatin kaç para?",
+ "slot": "21:00",
+ "sahne": "baba",
+ "lines": [
+  [
+   "cocuk",
+   "Daddy, how much is one hour of your time?",
+   "Baba, bir saatin kaç para?"
+  ],
+  [
+   "adam",
+   "Why do you ask? I am busy.",
+   "Neden sordun? İşim var."
+  ],
+  [
+   "cocuk",
+   "I have some money in my piggy bank.",
+   "Kumbaramda biraz param var."
+  ],
+  [
+   "adam",
+   "What do you want to buy?",
+   "Ne alacaksın?"
+  ],
+  [
+   "cocuk",
+   "One hour of you.",
+   "Senin bir saatini."
+  ]
+ ],
+ "video_basligi": "GERÇEKLER",
+ "son_soz": {
+  "satirlar": [
+   "Çocuğunu hatırlattık,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@zamanduragi.tr"
+ },
+ "etiket_sabit": true,
+ "son_bekle": 1.6,
+ "dil": "tr",
+ "ses_klasoru": "azrail/ses/902",
+ "caption": "Çocuğunun senden istediği şey pahalı değil.\nEn son ne zaman işi bırakıp yanına oturdun?\n\nBunu görmesi gereken birine gönder 👇",
+ "hashtags": [
+  "#hayatdersi",
+  "#gerçekler",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

@@ -1,0 +1,51 @@
+{
+ "id": "903",
+ "title": "Aynı gece, iki karşılama",
+ "slot": "21:00",
+ "sahne": "ev",
+ "lines": [
+  [
+   "kadin",
+   "Where were you? Late again?",
+   "Neredeydin? Yine mi geç kaldın?"
+  ],
+  [
+   "adam",
+   "I wish I had not come home.",
+   "Keşke gelmeseydim."
+  ],
+  [
+   "kadin2",
+   "You look tired. Come, I made tea.",
+   "Yorulmuşsun. Gel, çay koydum."
+  ],
+  [
+   "adam2",
+   "I am so glad I have a home.",
+   "İyi ki evim var."
+  ]
+ ],
+ "video_basligi": "GERÇEKLER",
+ "son_soz": {
+  "satirlar": [
+   "Evdekini hatırlattık,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@zamanduragi.tr"
+ },
+ "etiket_sabit": true,
+ "aralar": {
+  "2": 0.8
+ },
+ "dil": "tr",
+ "ses_klasoru": "azrail/ses/903",
+ "caption": "Yorgun gelen birine ilk sözün ne?\nBunu evdekine gönder.\n\nBunu görmesi gereken birine gönder 👇",
+ "hashtags": [
+  "#hayatdersi",
+  "#gerçekler",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

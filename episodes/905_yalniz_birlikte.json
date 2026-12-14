@@ -1,0 +1,49 @@
+{
+ "id": "905",
+ "title": "Yalnız mı, birlikte mi?",
+ "slot": "21:00",
+ "sahne": "tas",
+ "lines": [
+  [
+   "adam",
+   "I will handle it. Stay out of this.",
+   "Ben hallederim, sen karışma."
+  ],
+  [
+   "kadin",
+   "Fine. Push it alone.",
+   "İyi, tek başına it."
+  ],
+  [
+   "kadin2",
+   "Is it heavy? Come, let us push together.",
+   "Ağır mı? Ver, birlikte itelim."
+  ],
+  [
+   "adam2",
+   "With you, it feels light.",
+   "Seninle hafifledi."
+  ]
+ ],
+ "video_basligi": "GERÇEKLER",
+ "son_soz": {
+  "satirlar": [
+   "Yanındakini hatırlattık,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@zamanduragi.tr"
+ },
+ "etiket_sabit": true,
+ "son_bekle": 1.2,
+ "dil": "tr",
+ "ses_klasoru": "azrail/ses/905",
+ "caption": "Hayat ağır. Yalnız mı itiyorsun, birlikte mi?\nYanındakine gönder.\n\nBunu görmesi gereken birine gönder 👇",
+ "hashtags": [
+  "#hayatdersi",
+  "#gerçekler",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

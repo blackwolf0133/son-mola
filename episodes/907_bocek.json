@@ -1,0 +1,57 @@
+{
+ "id": "907",
+ "title": "Ben varken korkma",
+ "slot": "21:00",
+ "sahne": "bocek",
+ "lines": [
+  [
+   "kadin",
+   "There is a cockroach in the kitchen!",
+   "Mutfakta böcek var!"
+  ],
+  [
+   "adam",
+   "Do not be afraid. I am here.",
+   "Ben varken korkma."
+  ],
+  [
+   "adam",
+   "It flies! This one flies!",
+   "Uçuyor! Bu uçuyor!"
+  ],
+  [
+   "kadin",
+   "I thought you were here?",
+   "Hani sen vardın?"
+  ],
+  [
+   "azrail",
+   "Even I would not go in there.",
+   "Ben bile girmem oraya."
+  ]
+ ],
+ "video_basligi": "GERÇEKLER",
+ "son_soz": {
+  "satirlar": [
+   "Güldürdük,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@zamanduragi.tr"
+ },
+ "etiket_sabit": true,
+ "aralar": {
+  "2": 1.2,
+  "4": 0.6
+ },
+ "dil": "tr",
+ "ses_klasoru": "azrail/ses/907",
+ "caption": "Evde böceğe ilk kim gider? 😄\nO kişiye gönder.\n\nBunu görmesi gereken birine gönder 👇",
+ "hashtags": [
+  "#hayatdersi",
+  "#gerçekler",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}

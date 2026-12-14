@@ -7,6 +7,8 @@ from playwright.sync_api import sync_playwright
 
 here = Path(__file__).resolve().parent
 cfg = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')); out_path = sys.argv[2]
+if 'sahne' in cfg:   # 902+ sahneli bölümler
+    import runpy; runpy.run_path(str(Path(__file__).with_name('make_scene.py')), run_name='__main__'); sys.exit()
 HAZIR = cfg.get('ses_klasoru')   # hazır satır sesleri (L01.wav ...), ör. Gemini TTS
 TR = cfg.get('dil') == 'tr'   # Türkçe ses + İngilizce altyazı; yoksa İngilizce ses + Türkçe altyazı
 cache = Path.home() / '.cache'

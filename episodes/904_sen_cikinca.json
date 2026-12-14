@@ -1,0 +1,58 @@
+{
+ "id": "904",
+ "title": "Sen çıkınca ne konuşuldu?",
+ "slot": "21:00",
+ "sahne": "masa",
+ "lines": [
+  [
+   "a1",
+   "Is he gone? Did you hear what he did?",
+   "Gitti mi? Duydun mu yaptığını?"
+  ],
+  [
+   "a2",
+   "He was always like that.",
+   "Zaten hep böyleydi."
+  ],
+  [
+   "adam",
+   "What were you talking about?",
+   "Ne konuşuyordunuz?"
+  ],
+  [
+   "a1",
+   "Nothing. We were praising you.",
+   "Hiç. Seni övüyorduk."
+  ],
+  [
+   "azrail",
+   "Whoever talks about others with you, talks about you with others.",
+   "Yanında başkasını konuşan, başkasının yanında seni konuşur."
+  ]
+ ],
+ "video_basligi": "GERÇEKLER",
+ "son_soz": {
+  "satirlar": [
+   "Yüzüne söyledik,",
+   "bir takibi çok görme."
+  ],
+  "hesap": "@zamanduragi.tr"
+ },
+ "etiket_sabit": true,
+ "aralar": {
+  "0": 0.6,
+  "2": 1.0,
+  "4": 0.5
+ },
+ "dil": "tr",
+ "ses_klasoru": "azrail/ses/904",
+ "caption": "Yanında başkasını konuşan, başkasının yanında seni konuşur.\n\nBunu görmesi gereken birine gönder 👇",
+ "hashtags": [
+  "#hayatdersi",
+  "#gerçekler",
+  "#viral",
+  "#reels",
+  "#keşfet"
+ ],
+ "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir."
+}
