@@ -54,7 +54,9 @@ with tempfile.TemporaryDirectory() as tmp:
                 clip, _ = sf.read(tmp / 'b.wav')
         clip = clip * .85 / max(abs(clip).max(), 1e-9)
         parts.append((t, clip, who)); cues.append((t, t + len(clip) / sr + .3, en if TR else tr, who)); t += len(clip) / sr + .55
-    dur = round((t + 1.2) * 30) / 30; frames = round(dur * 30)
+    son = cfg.get('son_soz')                 # videonun sonunda takip çağrısı kartı
+    kart_bas = t + .5
+    dur = round((kart_bas + 3.5 if son else t + 1.2) * 30) / 30; frames = round(dur * 30)
     audio = np.zeros(int(dur * sr)); mouth = {'m': np.zeros(frames), 'r': np.zeros(frames)}
     for start, clip, who in parts:
         i = int(start * sr); audio[i:i + len(clip)] += clip[:len(audio) - i]
@@ -71,6 +73,23 @@ with tempfile.TemporaryDirectory() as tmp:
         page = page.replace(key, json.dumps(val))
     with sync_playwright() as p:
         browser = p.chromium.launch(); pg = browser.new_page(); pg.evaluate(page)
+        if son:
+            pg.evaluate('''([S, T0]) => {
+              const base = window.draw;
+              window.draw = t => {
+                const url = base(t); if (t < T0) return url;
+                const k = Math.min(1, (t - T0) / .5);
+                g.save(); g.globalAlpha = k; g.textAlign = 'center'; g.textBaseline = 'middle';
+                g.fillStyle = 'rgba(8,8,12,.9)'; g.fillRect(0, 0, 1080, 1920);
+                g.fillStyle = '#f4efe4'; g.font = 'bold 68px Georgia, serif';
+                S.satirlar.forEach((l, i) => g.fillText(l, 540, 720 + i * 100, 980));
+                const y = 720 + S.satirlar.length * 100 + 110;
+                g.fillStyle = '#ffe27a'; g.beginPath(); g.roundRect(310, y - 66, 460, 132, 66); g.fill();
+                g.fillStyle = '#14100e'; g.font = 'bold 62px "DejaVu Sans", sans-serif'; g.fillText('TAKİP ET', 540, y + 3);
+                g.fillStyle = '#f4efe4'; g.font = '46px "DejaVu Sans", sans-serif'; g.fillText(S.hesap, 540, y + 150);
+                g.restore(); return c.toDataURL('image/jpeg', .92);
+              };
+            }''', [son, kart_bas])
         enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-i', '-',
             '-i', str(tmp / 'ses.wav'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p',
             '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out_path], stdin=subprocess.PIPE)
