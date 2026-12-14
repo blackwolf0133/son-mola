@@ -144,6 +144,8 @@ def cmd_pick_publish(_):
 
 
 def caption(ep):
+    if ep.get("slot") == OZEL_SLOT and not ep.get("hashtags"):  # 21:00 videoları etiketsiz çıkmasın
+        ep = {**ep, "hashtags": ['#hayatdersi', '#gerçekler', '#viral', '#reels', '#keşfet'], "etiket_sabit": True}
     return f"{ep['caption']}\n\n{ep.get('not', AI_NOTE)}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 

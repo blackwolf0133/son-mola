@@ -6,9 +6,9 @@
  "not": "Animasyon ve ses yapay zekâ ile üretildi. Kurgu bir hikâyedir.",
  "hashtags": [
   "#hayatdersi",
-  "#aile",
-  "#animasyon",
   "#gerçekler",
+  "#viral",
+  "#reels",
   "#keşfet"
  ],
  "dil": "tr",
@@ -52,5 +52,6 @@
    "bir takibi çok görme."
   ],
   "hesap": "@zamanduragi.tr"
- }
+ },
+ "etiket_sabit": true
 }
