@@ -143,10 +143,24 @@ def cmd_pick_publish(_):
     set_output("id", eid)
 
 
+GENEL_ETIKETLER = {"#keşfet", "#kesfet", "#keşfetteyiz", "#keşfetbeniöneçıkar", "#viral", "#fyp", "#foryou", "#foryoupage", "#explore",
+                   "#explorepage", "#reels", "#reel", "#instagood", "#trend"}
+
+
+def konu_etiketleri(etiketler):
+    """Genel (erişime katkısı olmayan) etiketleri at, tekrarları sil, en çok 5 konu etiketi bırak (16 Aralık keşfet kuralları)."""
+    out = []
+    for h in etiketler:
+        if h.lower() in GENEL_ETIKETLER or h.lower() in [x.lower() for x in out]:
+            continue
+        out.append(h)
+    return out[:5]
+
+
 def caption(ep):
     if ep.get("slot") == OZEL_SLOT and not ep.get("hashtags"):  # 21:00 videoları etiketsiz çıkmasın
-        ep = {**ep, "hashtags": ['#hayatdersi', '#gerçekler', '#viral', '#reels', '#keşfet'], "etiket_sabit": True}
-    return f"{ep['caption']}\n\n{ep.get('not', AI_NOTE)}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+        ep = {**ep, "hashtags": ['#hayatdersi', '#gerçekler', '#tarih', '#gizem', '#zamandurağı'], "etiket_sabit": True}
+    return f"{ep['caption']}\n\n{ep.get('not', AI_NOTE)}\n\n{' '.join(konu_etiketleri(ep.get('hashtags', [])))}"
 
 
 def cmd_caption(a):
